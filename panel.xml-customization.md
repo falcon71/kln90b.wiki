@@ -8,6 +8,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             <AltimeterInterfaced>true</AltimeterInterfaced> <!-- true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true  -->
             <ObsSource>1</ObsSource> <!-- 0 to disable, otherwise 1 or 2. Required for approach approval. -->
             <HeadingInput>false</HeadingInput> <!-- true, when the KLN receives heading input -->
+            <ElectricityLvar>CIRCUIT ON:1</ElectricityLvar> <!-- this boolean LVar will be used to determine if the KLN 90B receives electricity -->
             <Airdata>
                 <IsInterfaced>false</IsInterfaced> <!-- Will also provide altitude data -->
                 <BaroSource>0</BaroSource> <!-- 1 or 2 if the baro setting of the respective altimeter is transmitted -->
@@ -41,6 +42,8 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 **ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg.
 
 **HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations.
+
+**ElectricityLvar**: If specified, the KLN 90B will check this boolean LVar for electricity. If the value is 0, then no electricity will be available and the KLN 90B will stay or turn off.
 
 ### Airdata
 **IsInterfaced**: If set to true, then the OTH 9 and OTH 10 pages will become available. The airdata computer will also provide altitude information which is more accurate than gray code.
