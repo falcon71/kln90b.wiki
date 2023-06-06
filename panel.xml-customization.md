@@ -1,0 +1,84 @@
+The behaviour of the unit can be customized with a panel.xml file. This file should reside in the panel folder next to the PANEL.CFG file.
+```xml
+<PlaneHTMLConfig>
+    <Instrument>
+        <Name>KLN90B</Name>
+        <VFROnly>false</VFROnly> <!-- true, if this instrument is not rated for IFR -->
+        <Input>
+            <AltimeterInterfaced>true</AltimeterInterfaced> <!-- true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true  -->
+            <ObsSource>1</ObsSource> <!-- 0 to disable, otherwise 1 or 2. Required for approach approval. -->
+            <HeadingInput>false</HeadingInput> <!-- true, when the KLN receives heading input -->
+            <Airdata>
+                <IsInterfaced>false</IsInterfaced> <!-- Will also provide altitude data -->
+                <BaroSource>0</BaroSource> <!-- 1 or 2 if the baro setting of the respective altimeter is transmitted -->
+            </Airdata>
+            <FuelComputer>
+                <IsInterfaced>false</IsInterfaced>
+                <Unit>GAL</Unit> <!-- GAL,IMP,L,KG or LB -->
+                <FOBTransmitted>true</FOBTransmitted> <!-- false if Fuel On Board must be entered by the pilot manually -->
+                <FuelUsedTransmitted>true</FuelUsedTransmitted> <!-- false if this fuel computer does not transmit Fuel Used -->
+            </FuelComputer>
+            <ExternalSwitches>
+                <LegObsSwitchInstalled>false</LegObsSwitchInstalled> <!-- true, when an external switch is installed, that toggles between LEG/OBS mode. Recommended for approaches. -->
+                <AppArmSwitchInstalled>false</AppArmSwitchInstalled> <!-- true, when an external switch is installed, that arms approach mode. Required for approach approval. -->
+            </ExternalSwitches>
+        </Input>
+        <Output>
+            <ObsTarget>1</ObsTarget> <!-- 0 to disable. If 1 or 2 is set, the KLN writes the OBS to this device -->
+            <AltitudeAlertEnabled>false</AltitudeAlertEnabled> <!-- false if altitude alert is disabled completely. even if true, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml-->
+            <WriteGPSLvars>true</WriteGPSLvars> <!-- if true, the KLN90 will write various GPS Lvars, which can be used for the HSI, RMI etc. -->
+        </Output>
+    </Instrument>
+</PlaneHTMLConfig>
+```
+
+**Name**: Required to be KLN90B in order to find the right tag
+
+**VFROnly**: If set to true, then a warning screen will be displayed at startup
+
+## Input
+**AltimeterInterfaced**: true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true
+**ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg.
+
+**HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations.
+
+### Airdata
+**IsInterfaced**: If set to true, then the OTH 9 and OTH 10 pages will become available. The airdata computer will also provide altitude information which is more accurate than gray code.
+
+**BaroSource**: Normally, the altimeter transmits pressure altitude and the pilot must enter the barometer setting for indicated altitude. Some air data computers may transmit barometer. If set to 1 or 2, then `KOHLSMAN SETTING HG:1` or `KOHLSMAN SETTING HG:2` will be read.
+
+### FuelComputer
+**IsInterfaced**: If set to true, then the OTH 5, OTH 6, OTH 7 and OTH 8 pages will become available.
+
+**Unit**: The unit, the computer uses. GAL,IMP,L,KG or LB
+
+**FOBTransmitted**: false if Fuel On Board must be entered by the pilot manually
+
+**FuelUsedTransmitted**: false if this fuel computer does not transmit Fuel Used
+
+### ExternalSwitches
+**LegObsSwitchInstalled**: If set to true, the MOD 1 and MOD 2 pages become readonly and an external switch must to used to toggle between the LEG and OBS mode.
+
+## Output
+**ObsTarget**: If set to 1 or 2, then the current OBS value is written using the `VOR1_SET` or `VOR2_SET` K Event.
+
+**AltitudeAlertEnabled**: If set to false, the SET 9 page will display FEATURE DISABLED. Note: In order to use the altitude alerter, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml
+
+**WriteGPSLvars**: If set to true, the following GPS LVars are written:
+* `GPS OVERRIDDEN`
+* `GPS MAGVAR`
+* `GPS CDI SCALING`
+* `GPS IS ACTIVE FLIGHT PLAN`
+* `GPS WP CROSS TRK`
+* `GPS WP DESIRED TRACK`
+* `GPS COURSE TO STEER`
+* `GPS WP BEARING`
+* `GPS WP TRUE BEARING`
+* `GPS WP DISTANCE`
+* `GPS POSITION LAT`
+* `GPS POSITION LON`
+* `GPS GROUND SPEED`
+* `GPS GROUND TRUE TRACK`
+* `GPS WP ETE`
+
+Please create an issue if you are missing a GPS LVar.
