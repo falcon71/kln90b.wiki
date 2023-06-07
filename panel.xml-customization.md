@@ -8,7 +8,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             <AltimeterInterfaced>true</AltimeterInterfaced> <!-- true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true  -->
             <ObsSource>1</ObsSource> <!-- 0 to disable, otherwise 1 or 2. Required for approach approval. -->
             <HeadingInput>false</HeadingInput> <!-- true, when the KLN receives heading input -->
-            <ElectricityLvar>CIRCUIT ON:1</ElectricityLvar> <!-- this boolean LVar will be used to determine if the KLN 90B receives electricity -->
+            <ElectricitySimVar>CIRCUIT ON:1</ElectricitySimVar> <!-- this boolean SimVar will be used to determine if the KLN 90B receives electricity -->
             <Airdata>
                 <IsInterfaced>false</IsInterfaced> <!-- Will also provide altitude data -->
                 <BaroSource>0</BaroSource> <!-- 1 or 2 if the baro setting of the respective altimeter is transmitted -->
@@ -27,7 +27,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
         <Output>
             <ObsTarget>1</ObsTarget> <!-- 0 to disable. If 1 or 2 is set, the KLN writes the OBS to this device -->
             <AltitudeAlertEnabled>false</AltitudeAlertEnabled> <!-- false if altitude alert is disabled completely. even if true, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml-->
-            <WriteGPSLvars>true</WriteGPSLvars> <!-- if true, the KLN90 will write various GPS Lvars, which can be used for the HSI, RMI etc. -->
+            <WriteGPSSimVars>true</WriteGPSSimVars> <!-- if true, the KLN90 will write various GPS SimVars, which can be used for the HSI, RMI etc. -->
         </Output>
     </Instrument>
 </PlaneHTMLConfig>
@@ -43,7 +43,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 
 **HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations.
 
-**ElectricityLvar**: If specified, the KLN 90B will check this boolean LVar for electricity. If the value is 0, then no electricity will be available and the KLN 90B will stay or turn off.
+**ElectricitySimVar**: If specified, the KLN 90B will check this boolean SimVar for electricity. If the value is 0, then no electricity will be available and the KLN 90B will stay or turn off.
 
 ### Airdata
 **IsInterfaced**: If set to true, then the OTH 9 and OTH 10 pages will become available. The airdata computer will also provide altitude information which is more accurate than gray code.
@@ -67,7 +67,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 
 **AltitudeAlertEnabled**: If set to false, the SET 9 page will display FEATURE DISABLED. Note: In order to use the altitude alerter, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml
 
-**WriteGPSLvars**: If set to true, the following GPS LVars are written:
+**WriteGPSSimVars**: If set to true, the following GPS SimVars are written:
 * `GPS OVERRIDDEN`
 * `GPS MAGVAR`
 * `GPS CDI SCALING`
@@ -84,4 +84,4 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 * `GPS GROUND TRUE TRACK`
 * `GPS WP ETE`
 
-Please create an issue if you are missing a GPS LVar.
+Please create an issue if you are missing a GPS SimVar.
