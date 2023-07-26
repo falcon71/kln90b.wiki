@@ -71,6 +71,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 * `GPS OVERRIDDEN`
 * `GPS MAGVAR`
 * `GPS CDI SCALING`
+* `GPS IS ACTIVE WAY POINT`
 * `GPS IS ACTIVE FLIGHT PLAN`
 * `GPS WP CROSS TRK`
 * `GPS WP DESIRED TRACK`
@@ -83,5 +84,25 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 * `GPS GROUND SPEED`
 * `GPS GROUND TRUE TRACK`
 * `GPS WP ETE`
+* `GPS WP ETA`
+* `GPS ETE`
+* `GPS ETA`
+* `GPS FLIGHT PLAN WP COUNT`
+* `GPS FLIGHT PLAN WP INDEX`
+* `GPS WP PREV VALID`
+* `GPS WP PREV ID`
+* `GPS WP PREV LAT`
+* `GPS WP PREV LON`
+* `GPS WP NEXT ID`
+* `GPS WP NEXT LAT`
+* `GPS WP NEXT LON`
+
+Since the KLN 90B cannot output vertical information, the following SimVars are set to 0:
+
+* `GPS GSI SCALING`
+* `GPS VERTICAL ANGLE`
+* `GPS VERTICAL ANGLE ERROR`
+* `GPS VERTICAL ERROR`
+* `GPS HAS GLIDEPATH`
 
 Please create an issue if you are missing a GPS SimVar.
