@@ -109,4 +109,6 @@ Since the KLN 90B cannot output vertical information, the following SimVars are 
 * `GPS VERTICAL ERROR`
 * `GPS HAS GLIDEPATH`
 
+Additionally, the device will sync FPL 0 back to the internal simulator flightplan if this setting is true.
+
 Please create an issue if you are missing a GPS SimVar.
