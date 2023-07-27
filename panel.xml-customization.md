@@ -96,6 +96,9 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 * `GPS WP NEXT ID`
 * `GPS WP NEXT LAT`
 * `GPS WP NEXT LON`
+* `GPS OBS VALUE`
+* `GPS OBS ACTIVE`
+* `GPS IS APPROACH ACTIVE`
 
 Since the KLN 90B cannot output vertical information, the following SimVars are set to 0:
 
