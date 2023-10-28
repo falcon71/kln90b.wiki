@@ -6,7 +6,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
         <VFROnly>false</VFROnly> <!-- true, if this instrument is not rated for IFR -->
         <Input>
             <AltimeterInterfaced>true</AltimeterInterfaced> <!-- true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true  -->
-            <ObsSource>1</ObsSource> <!-- 0 to disable, otherwise 1 or 2. Required for approach approval. -->
+            <ObsSource>1</ObsSource> <!-- 0 to disable, otherwise 1 or 2. Required for approach approval. Synced with L:KLN90B_ObsSource -->
             <HeadingInput>false</HeadingInput> <!-- true, when the KLN receives heading input -->
             <ElectricitySimVar>CIRCUIT ON:1</ElectricitySimVar> <!-- this boolean SimVar will be used to determine if the KLN 90B receives electricity -->
             <Airdata>
@@ -25,9 +25,9 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             </ExternalSwitches>
         </Input>
         <Output>
-            <ObsTarget>1</ObsTarget> <!-- 0 to disable. If 1 or 2 is set, the KLN writes the OBS to this device -->
+            <ObsTarget>1</ObsTarget> <!-- 0 to disable. If 1 or 2 is set, the KLN writes the OBS to this device. Synced with L:KLN90B_ObsTarget -->
             <AltitudeAlertEnabled>false</AltitudeAlertEnabled> <!-- false if altitude alert is disabled completely. even if true, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml-->
-            <WriteGPSSimVars>true</WriteGPSSimVars> <!-- if true, the KLN90 will write various GPS SimVars, which can be used for the HSI, RMI etc. -->
+            <WriteGPSSimVars>true</WriteGPSSimVars> <!-- if true, the KLN90 will write various GPS SimVars, which can be used for the HSI, RMI etc.  Synced with L:KLN90B_WriteGpsSimvars -->
         </Output>
     </Instrument>
 </PlaneHTMLConfig>
@@ -39,7 +39,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 
 ## Input
 **AltimeterInterfaced**: true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true
-**ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg.
+**ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg. You may change this value on the fly by writing L:KLN90B_ObsSource.
 
 **HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations.
 
@@ -63,7 +63,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 **LegObsSwitchInstalled**: If set to true, the MOD 1 and MOD 2 pages become readonly and an external switch must to used to toggle between the LEG and OBS mode.
 
 ## Output
-**ObsTarget**: If set to 1 or 2, then the current OBS value is written using the `VOR1_SET` or `VOR2_SET` K Event.
+**ObsTarget**: If set to 1 or 2, then the current OBS value is written using the `VOR1_SET` or `VOR2_SET` K Event. You may change this value on the fly by writing L:KLN90B_ObsTarget.
 
 **AltitudeAlertEnabled**: If set to false, the SET 9 page will display FEATURE DISABLED. Note: In order to use the altitude alerter, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml
 
@@ -109,6 +109,6 @@ Since the KLN 90B cannot output vertical information, the following SimVars are 
 * `GPS VERTICAL ERROR`
 * `GPS HAS GLIDEPATH`
 
-Additionally, the device will sync FPL 0 back to the internal simulator flightplan if this setting is true.
+Additionally, the device will sync FPL 0 back to the internal simulator flightplan if this setting is true. You may change this value on the fly by writing L:KLN90B_WriteGpsSimvars.
 
 Please create an issue if you are missing a GPS SimVar.
