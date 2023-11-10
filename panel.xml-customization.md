@@ -39,6 +39,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 
 ## Input
 **AltimeterInterfaced**: true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true
+
 **ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg. You may change this value on the fly by writing L:KLN90B_ObsSource.
 
 **HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations.
@@ -48,7 +49,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 ### Airdata
 **IsInterfaced**: If set to true, then the OTH 9 and OTH 10 pages will become available. The airdata computer will also provide altitude information which is more accurate than gray code.
 
-**BaroSource**: Normally, the altimeter transmits pressure altitude and the pilot must enter the barometer setting for indicated altitude. Some air data computers may transmit barometer. If set to 1 or 2, then `KOHLSMAN SETTING HG:1` or `KOHLSMAN SETTING HG:2` will be read.
+**BaroSource**: Normally, the altimeter transmits pressure altitude and the pilot must enter the barometer setting for indicated altitude. Some air data computers may transmit the barometer. If set to 1 or 2, then `KOHLSMAN SETTING HG:1` or `KOHLSMAN SETTING HG:2` will be read.
 
 ### FuelComputer
 **IsInterfaced**: If set to true, then the OTH 5, OTH 6, OTH 7 and OTH 8 pages will become available.
