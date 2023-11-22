@@ -8,7 +8,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             <AltimeterInterfaced>true</AltimeterInterfaced> <!-- true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true  -->
             <ObsSource>1</ObsSource> <!-- 0 to disable, otherwise 1 or 2. Required for approach approval. Synced with L:KLN90B_ObsSource -->
             <HeadingInput>false</HeadingInput> <!-- true, when the KLN receives heading input -->
-            <ElectricitySimVar>CIRCUIT ON:1</ElectricitySimVar> <!-- this boolean SimVar will be used to determine if the KLN 90B receives electricity -->
+            <ElectricitySimVar>CIRCUIT ON:1</ElectricitySimVar> <!-- this boolean SimVar will be used to determine if the KLN 90B receives electricity.If an index is used, it is synced with L:KLN90B_ElectricitySimVarIndex -->
             <Airdata>
                 <IsInterfaced>false</IsInterfaced> <!-- Will also provide altitude data -->
                 <BaroSource>0</BaroSource> <!-- 1 or 2 if the baro setting of the respective altimeter is transmitted -->
@@ -40,11 +40,11 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 ## Input
 **AltimeterInterfaced**: true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true
 
-**ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg. You may change this value on the fly by writing L:KLN90B_ObsSource.
+**ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg. You may change this value on the fly by writing `L:KLN90B_ObsSource`.
 
 **HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations.
 
-**ElectricitySimVar**: If specified, the KLN 90B will check this boolean SimVar for electricity. If the value is 0, then no electricity will be available and the KLN 90B will stay or turn off.
+**ElectricitySimVar**: If specified, the KLN 90B will check this boolean SimVar for electricity. If the value is 0, then no electricity will be available and the KLN 90B will stay or turn off. If this is an indexed value (seperated by a colon), then the index may be changed on the fly by writing `L:KLN90B_ElectricitySimVarIndex`.
 
 ### Airdata
 **IsInterfaced**: If set to true, then the OTH 9 and OTH 10 pages will become available. The airdata computer will also provide altitude information which is more accurate than gray code.
@@ -64,7 +64,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 **LegObsSwitchInstalled**: If set to true, the MOD 1 and MOD 2 pages become readonly and an external switch must to used to toggle between the LEG and OBS mode. Use `GPS OBS ACTIVE` to toggle between OBS and LEG mode. For more details, see [[External Annunciators|External-Annunciators]].
 
 ## Output
-**ObsTarget**: If set to 1 or 2, then the current OBS value is written using the `VOR1_SET` or `VOR2_SET` K Event. You may change this value on the fly by writing L:KLN90B_ObsTarget.
+**ObsTarget**: If set to 1 or 2, then the current OBS value is written using the `VOR1_SET` or `VOR2_SET` K Event. You may change this value on the fly by writing `L:KLN90B_ObsTarget`.
 
 **AltitudeAlertEnabled**: If set to false, the SET 9 page will display FEATURE DISABLED. Note: In order to use the altitude alerter, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml
 
@@ -110,6 +110,6 @@ Since the KLN 90B cannot output vertical information, the following SimVars are 
 * `GPS VERTICAL ERROR`
 * `GPS HAS GLIDEPATH`
 
-Additionally, the device will sync FPL 0 back to the internal simulator flightplan if this setting is true. You may change this value on the fly by writing L:KLN90B_WriteGpsSimvars.
+Additionally, the device will sync FPL 0 back to the internal simulator flightplan if this setting is true. You may change this value on the fly by writing `L:KLN90B_WriteGpsSimvars`.
 
 Please create an issue if you are missing a GPS SimVar.
