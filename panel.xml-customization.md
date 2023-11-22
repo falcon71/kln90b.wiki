@@ -61,7 +61,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 **FuelUsedTransmitted**: false if this fuel computer does not transmit Fuel Used
 
 ### ExternalSwitches
-**LegObsSwitchInstalled**: If set to true, the MOD 1 and MOD 2 pages become readonly and an external switch must to used to toggle between the LEG and OBS mode.
+**LegObsSwitchInstalled**: If set to true, the MOD 1 and MOD 2 pages become readonly and an external switch must to used to toggle between the LEG and OBS mode. Use `GPS OBS ACTIVE` to toggle between OBS and LEG mode. For more details, see [[External Annunciators|External-Annunciators]].
 
 ## Output
 **ObsTarget**: If set to 1 or 2, then the current OBS value is written using the `VOR1_SET` or `VOR2_SET` K Event. You may change this value on the fly by writing L:KLN90B_ObsTarget.
