@@ -1,8 +1,4 @@
----
-This page is a draft, this functionality is not yet available.
----
-
-This page describes how to interface the KLN-90B with external annunciators. This page uses an example implementation for the MD41.
+This page describes how to interface the KLN-90B with external annunciators. It uses an example implementation for the MD41.
 
 # Lights
 
