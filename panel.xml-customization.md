@@ -100,7 +100,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 * `GPS OBS VALUE`
 * `GPS OBS ACTIVE`
 * `GPS IS APPROACH ACTIVE`
-* `GPS APPROACH MODE` 0 = ENROUTE, 1 = APR ARM, 2 = APR ACTIVE
+* `GPS APPROACH MODE` 0 = ENROUTE, 1 = APR ARM, 2 = APR ACTIVE, 3 = Selftest (ARM and ACTIVE should both be lit on external annunciators. Only used during selftest, not during normal operation)
 
 Since the KLN 90B cannot output vertical information, the following SimVars are set to 0:
 
