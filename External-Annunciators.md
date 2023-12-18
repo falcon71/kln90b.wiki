@@ -20,7 +20,7 @@ Bind the lights to the following conditions:
 
 **WPT** `L:KLN90B_WptLight` = 1
 
-`GPS APPROACH MODE` will be set to 3 during light test when the self test page is shown. This signals, that ARM and ACTV should both be lit. It will not be set to 3 during normal operation.
+`GPS APPROACH MODE` will be set to 3 during light test when the self test page is shown. This signals, that ARM and ACTV should both be lit. It will not be set to 3 during normal operation. Alternatively, you can check `L:KLN90B_AnnunTest` to light up all lights during self-test.
 
 # Buttons
 
