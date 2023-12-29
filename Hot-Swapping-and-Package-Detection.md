@@ -6,7 +6,7 @@ The KLN 90B supports hot swapping with other GPS units. To disable the KLN 90B, 
 
 A few settings from the [[panel.xml|panel.xml-customization]] can be changed dynamically on the fly. See [[LVars.ts|https://github.com/falcon71/kln90b/blob/main/kln90b/LVars.ts]] for the current list. Drop me a message if you are missing an LVar.
 
-# Device detection
+# Package detection
 
 If the KLN 90B is only optional in your aircraft, you may not want to link it directly and load it only if it is available instead. The following package detection code was kindly provided by https://pms50.com:
 ```
