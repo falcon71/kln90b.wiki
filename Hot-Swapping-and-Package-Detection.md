@@ -71,7 +71,7 @@ If the KLN 90B is only optional in your aircraft, you may not want to link it di
     }, 1000);   
 </script>
 ```
-Save it in your aircraft package under `html_ui\Pages\VCockpit\Instruments\NavSystems\YOUR-UNIQUE-PACKAGE\KLN90B_int\KLN90B_int.html`. Then use the following path in your panel.xml:
+Save it in your aircraft package under `html_ui\Pages\VCockpit\Instruments\NavSystems\YOUR-UNIQUE-PACKAGE\KLN90B_int\KLN90B_int.html`. Then use the following path in your panel.cfg:
 ```
 htmlgauge00=NavSystems/YOUR-UNIQUE-PACKAGE/KLN90B_int/KLN90B_int.html, 0, 0, 860,388
 ```
