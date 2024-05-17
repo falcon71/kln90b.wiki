@@ -1,6 +1,6 @@
 This page gives some guidance on how to control the KLN 90B with external hardware.
 
-The KLN 90B is controlled entirely with H-Events. There current list of events can be found [here](https://github.com/falcon71/kln90b/blob/main/kln90b/HEvents.ts).
+The KLN 90B is controlled entirely with H-Events. The current list of events can be found [here](https://github.com/falcon71/kln90b/blob/main/kln90b/HEvents.ts).
 
 # SPAD.neXt
 
