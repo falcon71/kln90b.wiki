@@ -27,6 +27,6 @@ Upon startup, the KLN will load the simulator flight plan from the world map int
 To load a .fpl file, save the file at Community\falcon71-kln90b\flightplan\kln\kln.fpl. The file must be named kln.fpl, no other name can be used. Then go to the SET 10 page, press IMPORT FPL and follow the dialogue.
 
 ## The AIRAC is out of date
-The KLN uses the AIRAC from the base sim. Either wait until Asobo updates the AIRAC or update it with Navigraph.
+The KLN uses the AIRAC from the base sim. Either wait until Asobo updates the AIRAC or update it with Navigraph. Another workaround is to set the date in the sim to the past.
 
 Approaches cannot be loaded with an outdated AIRAC.
