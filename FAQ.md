@@ -20,8 +20,13 @@ This is caused by a glow effect. It looks fine in 3D cockpits, but causes the po
 
 ## How do I load a flight plan
 
-## Simulator flight plan
+### Simulator flight plan
 Upon startup, the KLN will load the simulator flight plan from the world map into FPL 0. 
 
-## .fpl file
+### .fpl file
 To load a .fpl file, save the file at Community\falcon71-kln90b\flightplan\kln\kln.fpl. The file must be named kln.fpl, no other name can be used. Then go to the SET 10 page, press IMPORT FPL and follow the dialogue.
+
+## The AIRAC is out of date
+The KLN uses the AIRAC from the base sim. Either wait until Asobo updates the AIRAC or update it with Navigraph.
+
+Approaches cannot be loaded with an outdated AIRAC.
