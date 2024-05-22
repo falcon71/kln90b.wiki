@@ -1,10 +1,10 @@
-* # Pilots
-  * [Aircraft-using-the-KLN-90B](https://github.com/falcon71/kln90b/wiki/Aircraft-using-the-KLN-90B)
-  * [External Hardware](https://github.com/falcon71/kln90b/wiki/External-Hardware)
-  * [FAQ](https://github.com/falcon71/kln90b/wiki/FAQ)
-  * [Keyboard Mode](https://github.com/falcon71/kln90b/wiki/Keyboard-Mode)
-  * [Known Limitations](https://github.com/falcon71/kln90b/wiki/Known-Limitations)
-* # Aircraft developers
-  * [External Annunciators](https://github.com/falcon71/kln90b/wiki/External-Annunciators)
-  * [Hot Swapping and Package Detection](https://github.com/falcon71/kln90b/wiki/Hot-Swapping-and-Package-Detection)
-  * [panel.xml customization](https://github.com/falcon71/kln90b/wiki/panel.xml-customization)
+# Pilots
+* [Aircraft-using-the-KLN-90B](https://github.com/falcon71/kln90b/wiki/Aircraft-using-the-KLN-90B)
+* [External Hardware](https://github.com/falcon71/kln90b/wiki/External-Hardware)
+* [FAQ](https://github.com/falcon71/kln90b/wiki/FAQ)
+* [Keyboard Mode](https://github.com/falcon71/kln90b/wiki/Keyboard-Mode)
+* [Known Limitations](https://github.com/falcon71/kln90b/wiki/Known-Limitations)
+# Aircraft developers
+* [External Annunciators](https://github.com/falcon71/kln90b/wiki/External-Annunciators)
+* [Hot Swapping and Package Detection](https://github.com/falcon71/kln90b/wiki/Hot-Swapping-and-Package-Detection)
+* [panel.xml customization](https://github.com/falcon71/kln90b/wiki/panel.xml-customization)
