@@ -69,3 +69,9 @@ KLN90B_Brt_Dec#(>H:KLN90B_Brt_Dec)
 </details>
 
 After editing the file, a restart of FSUIPC is required. The events can now be assigned to buttons.
+
+# StreamDeck
+
+The Avionics Suite AxisAndOhs Plugin by Guenseli includes the KLN 90B:
+
+https://en.flightsim.to/file/44350/standard-avionics-suite-for-streamdeck-xl
