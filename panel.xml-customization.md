@@ -77,8 +77,8 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 * `GPS WP CROSS TRK`
 * `GPS WP DESIRED TRACK`
 * `GPS COURSE TO STEER`
-* `GPS WP BEARING`
-* `GPS WP TRUE BEARING`
+* `GPS WP BEARING` - Please see [RMI](https://github.com/falcon71/kln90b/wiki/RMI)
+* `GPS WP TRUE BEARING`- Please see [RMI](https://github.com/falcon71/kln90b/wiki/RMI)
 * `GPS WP DISTANCE`
 * `GPS POSITION LAT`
 * `GPS POSITION LON`
