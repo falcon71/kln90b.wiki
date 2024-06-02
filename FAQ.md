@@ -1,7 +1,8 @@
-## I press the power button and the device stays off
+## How do I turn on the KLN 90B?
 
-Make sure your aircraft is powered. It will also take a few seconds for the screen to warm up, before the welcome page
-will be shown. Also check that the aircraft has electricity and no circuit brakers are pulled.
+1. Make sure your aircraft is powered, the avionics bus is on and no circuit brakers are pulled
+2. Turn on the KLN 90B by pushing the power button in, it is located on the upper right side of the unit
+3. Wait a few seconds, the screen will need to warm up before it shows the welcome page
 
 ## It takes a long time until a GPS signal is acquired
 
