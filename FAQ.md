@@ -31,3 +31,9 @@ To load a .fpl file, save the file at Community\falcon71-kln90b\flightplan\kln\k
 The KLN uses the AIRAC from the base sim. Either wait until Asobo updates the AIRAC or update it with Navigraph. Another workaround is to set the date in the sim to the past.
 
 Approaches cannot be loaded with an outdated AIRAC.
+
+### Updating the nav data
+If you use Navigraph, please see these instructions on how to update the nav data, no further steps are required in the KLN:
+https://forum.navigraph.com/t/faq-msfs-how-to-install-update-the-navigraph-navdata-installer/4135
+
+Otherwise, the Asobo updates will be applied automatically when available, no further steps are required in the KLN.
