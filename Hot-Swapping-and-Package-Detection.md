@@ -4,8 +4,6 @@ This page gives guidance on hot swapping and package detection
 
 The KLN 90B supports hot swapping with other GPS units. To disable the KLN 90B, simply set the LVar `L:KLN90B_Disabled` to 1. The KLN 90B will suspend all internal loops. To wake it back up, set `L:KLN90B_Disabled` back to 0. It will resume where it was left off.
 
-The KLN 90B will start right away after `L:KLN90B_Disabled` is set to 0. Please make sure, that that all other GPS devices have finished powering down before enabling the KLN. Another device may set `GPS OVERRIDDEN` to 0 while powering down after the KLN has been started, causing the GPS SimVars to be set by the sim and not the KLN.
-
 A few settings from the [[panel.xml|panel.xml-customization]] can be changed dynamically on the fly. See [[LVars.ts|https://github.com/falcon71/kln90b/blob/main/kln90b/LVars.ts]] for the current list. Drop me a message if you are missing an LVar.
 
 # Package detection
