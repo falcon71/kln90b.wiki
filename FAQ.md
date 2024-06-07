@@ -1,7 +1,7 @@
 ## How do I turn on the KLN 90B?
 
 1. Make sure your aircraft is powered, the avionics bus is on and no circuit brakers are pulled
-2. Turn on the KLN 90B by pushing the power button in, it is located on the upper right side of the unit
+2. Turn on the KLN 90B by pushing the power button in, it is located on the upper right side of the unit (Some aircraft may require a right click or holding the left mouse button and then doing a right click)
 3. Wait a few seconds, the screen will need to warm up before it shows the welcome page
 
 ## It takes a long time until a GPS signal is acquired
