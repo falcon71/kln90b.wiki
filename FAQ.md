@@ -27,10 +27,13 @@ Upon startup, the KLN will load the simulator flight plan from the world map int
 ### .fpl file
 To load a .fpl file, save the file at Community\falcon71-kln90b\flightplan\kln\kln.fpl. The file must be named kln.fpl, no other name can be used. Then go to the SET 10 page, press IMPORT FPL and follow the dialogue.
 
+### User Waypoints
+User waypoints or coordinate waypoints will be imported as SUP waypoints. Those waypoints are marked as temporary and are treated the same way as waypoints created on the REF page. This means, those waypoints will automatically be deleted once they are no longer used in a flight plan and the device has been turned off.
+If a flight plan contains more than 30 waypoints, the remaining waypoints will be imported, but not added into the flight plan. They can be still be added to the flight plan manually during the flight.
+The name of SUP waypoints have a maximum length of 5 characters and the KLN will ensure, that the name is unique. If no unique name could be generated, then the waypoint will be skipped.
+
 ## The AIRAC is out of date
 The KLN uses the AIRAC from the base sim. Either wait until Asobo updates the AIRAC or update it with Navigraph. Another workaround is to set the date in the sim to the past.
-
-Approaches cannot be loaded with an outdated AIRAC.
 
 ### Updating the nav data
 If you use Navigraph, please see these instructions on how to update the nav data of the sim, no further steps are required in the KLN:
