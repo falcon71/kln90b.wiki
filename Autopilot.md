@@ -1,2 +1,2 @@
 The real KLN 90B does not have an integrated autopilot. Therefore, this simulation does include a custom autopilot either.
-It writes all GPS SimVars that are required for the default autopilot to work. You may use the default autopilot or write your own custom autopilot.
+It writes all GPS SimVars that are required for the default autopilot to work. It will behave as if roll steering was used. You may use the default autopilot or write your own custom autopilot.
