@@ -24,8 +24,8 @@ This is caused by a glow effect. It looks fine in 3D cockpits, but causes the po
 ### Simulator flight plan
 Upon startup, the KLN will load the simulator flight plan from the world map into FPL 0. 
 
-### .fpl file
-To load a .fpl file, save the file at Community\falcon71-kln90b\flightplan\kln\kln.fpl. The file must be named kln.fpl, no other name can be used. Then go to the SET 10 page, press IMPORT FPL and follow the dialogue.
+### .pln file
+To load a .pln file, save the file at Community\falcon71-kln90b\flightplan\kln\kln.pln. The file must be named kln.pln, no other name can be used. Then go to the SET 10 page, press IMPORT FPL and follow the dialogue.
 
 ### User Waypoints
 User waypoints or coordinate waypoints will be imported as SUP waypoints. Those waypoints are marked as temporary and are treated the same way as waypoints created on the REF page. This means, those waypoints will automatically be deleted once they are no longer used in a flight plan and the device has been turned off.
