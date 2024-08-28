@@ -6,6 +6,7 @@
 * [Known Limitations](https://github.com/falcon71/kln90b/wiki/Known-Limitations)
 # Aircraft developers
 * [Autopilot](https://github.com/falcon71/kln90b/wiki/Autopilot)
+* [Bundling the KLN with your aircraft](Bundling-the-KLN-with-your-aircraft)
 * [CDI/HSI](https://github.com/falcon71/kln90b/wiki/CDI--HSI)
 * [External Annunciators](https://github.com/falcon71/kln90b/wiki/External-Annunciators)
 * [Hot Swapping and Package Detection](https://github.com/falcon71/kln90b/wiki/Hot-Swapping-and-Package-Detection)
