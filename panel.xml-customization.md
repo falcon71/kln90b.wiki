@@ -3,6 +3,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 <PlaneHTMLConfig>
     <Instrument>
         <Name>KLN90B</Name>
+	<BasePath>coui://html_ui/Pages/VCockpit/Instruments/NavSystems/GPS/KLN90B</BasePath><!-- Only needed, if you bundle the KLN with your aircraft. No trailing slashes -->
         <VFROnly>false</VFROnly> <!-- true, if this instrument is not rated for IFR -->
         <Input>
             <AltimeterInterfaced>true</AltimeterInterfaced> <!-- true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true  -->
@@ -36,6 +37,8 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 **Name**: Required to be KLN90B in order to find the right tag
 
 **VFROnly**: If set to true, then a warning screen will be displayed at startup
+
+**BasePath**: Only necessary when [bundling the KLN with your aircraft](Bundling-the-KLN-with-your-aircraft).
 
 ## Input
 **AltimeterInterfaced**: true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true
