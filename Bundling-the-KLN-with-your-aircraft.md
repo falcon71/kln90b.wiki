@@ -7,7 +7,7 @@ However, XBox users have no way to download the KLN and therefore you may choose
 3. Add the following line to the [[panel.xml|panel.xml-customization]] and change the path to your unique aircraft path:
 ```
 <Instrument>
-  <BasePath>coui://html_ui/Pages/VCockpit/Instruments/NavSystems/GPS/KLN90B</BasePath><!-- Only needed, if you bundle the KLN with your aircraft. No trailing slashes -->
+  <BasePath>html_ui/Pages/VCockpit/Instruments/NavSystems/GPS/KLN90B</BasePath><!-- Only needed, if you bundle the KLN with your aircraft. No trailing slashes -->
   [...]
 </Instrument>
 ```
