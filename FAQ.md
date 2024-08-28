@@ -27,6 +27,8 @@ Upon startup, the KLN will load the simulator flight plan from the world map int
 ### .pln file
 To load a .pln file, save the file at Community\falcon71-kln90b\flightplan\kln\kln.pln. The file must be named kln.pln, no other name can be used. Then go to the SET 10 page, press IMPORT FPL and follow the dialogue.
 
+Note: This feature is not available on XBox. The import button will not be visible if no kln.pln exists.
+
 ### User Waypoints
 User waypoints or coordinate waypoints will be imported as SUP waypoints. Those waypoints are marked as temporary and are treated the same way as waypoints created on the REF page. This means, those waypoints will automatically be deleted once they are no longer used in a flight plan and the device has been turned off.
 If a flight plan contains more than 30 waypoints, the remaining waypoints will be imported, but not added into the flight plan. They can be still be added to the flight plan manually during the flight.
