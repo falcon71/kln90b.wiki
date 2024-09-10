@@ -75,3 +75,8 @@ After editing the file, a restart of FSUIPC is required. The events can now be a
 The Avionics Suite AxisAndOhs Plugin by Guenseli includes the KLN 90B:
 
 https://en.flightsim.to/file/44350/standard-avionics-suite-for-streamdeck-xl
+
+# 3D Printing
+
+ccrawford provides files and instructions for 3D printing your own KLN 90B and controlling it with Mobiflight:
+https://github.com/ccrawford/FSHardware/tree/main/KLN%2090B%20GPS
