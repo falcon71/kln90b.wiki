@@ -3,9 +3,9 @@ This is a list of known aircraft, that use this KLN 90B:
 * [Black Square - Duke Bundle](https://www.justflight.com/product/black-square-piston-turbine-duke-bundle)
 * [Black Square - Piston Duke](https://www.justflight.com/product/black-square-piston-duke)
 * [Black Square - Turbine Duke](https://www.justflight.com/product/black-square-turbine-duke)
+* [Sal1800 - Cessna T206H](https://flightsim.to/file/75081/cessna-t206h)
 
 
 Upcoming:
 * [A2A Simulations - Aerostar 600](https://a2asimulations.com/forum/viewtopic.php?t=76978) 
 * [KAI 31 - TU-134](https://forums.flightsimulator.com/t/tu-134-by-kai-31/389415)
-* [Sal1800 - Cessna T206H](https://flightsim.to/file/75081/cessna-t206h)
