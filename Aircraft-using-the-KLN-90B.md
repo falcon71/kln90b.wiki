@@ -8,4 +8,5 @@ This is a list of known aircraft, that use this KLN 90B:
 
 Upcoming:
 * [A2A Simulations - Aerostar 600](https://a2asimulations.com/forum/viewtopic.php?t=76978) 
-* [KAI 31 - TU-134](https://forums.flightsimulator.com/t/tu-134-by-kai-31/389415)
+* [Ablomis - Tu-154](https://www.patreon.com/ablomis) 
+* [KAI 31 - Tu-134](https://forums.flightsimulator.com/t/tu-134-by-kai-31/389415)
