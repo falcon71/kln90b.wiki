@@ -5,6 +5,7 @@
 * [Keyboard Mode](https://github.com/falcon71/kln90b/wiki/Keyboard-Mode)
 * [Known Limitations](https://github.com/falcon71/kln90b/wiki/Known-Limitations)
 # Aircraft developers
+* [3D Model](https://github.com/falcon71/kln90b/wiki/3D-Model)
 * [Autopilot](https://github.com/falcon71/kln90b/wiki/Autopilot)
 * [Bundling the KLN with your aircraft](Bundling-the-KLN-with-your-aircraft)
 * [CDI/HSI](https://github.com/falcon71/kln90b/wiki/CDI--HSI)
