@@ -1,5 +1,8 @@
 This page describes how to interface the KLN-90B with external annunciators. It uses an example implementation for the MD41.
 
+> [!NOTE]  
+> External annunciators and buttons are optional. A NAV/GPS switch is only necessary if the unit should drive the HSI. If no OBS/LEG switch is installed, the user can change the mode on the MOD pages. The GPS/APR button and related annunciators are only required, if the unit is to be used for IFR approaches. All other lights are optional. 
+
 # Lights
 
 Bind the lights to the following conditions:
