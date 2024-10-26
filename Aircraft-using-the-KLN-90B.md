@@ -1,5 +1,6 @@
 This is a list of known aircraft, that use this KLN 90B:
 * [A2A Simulations - Accu-Sim Comanche](https://a2asimulations.com/product/accu-sim-comanche-msfs/)
+* [bagolu & MBX Aviation - FR172 Reims Rocket / Cessna R172K Hawk XP](https://flightsim.to/file/42097/rf172-reims-rocket-cessna-r172-hawk-xp-ii) 
 * [Black Square - Duke Bundle](https://www.justflight.com/product/black-square-piston-turbine-duke-bundle)
 * [Black Square - Piston Duke](https://www.justflight.com/product/black-square-piston-duke)
 * [Black Square - Turbine Duke](https://www.justflight.com/product/black-square-turbine-duke)
@@ -9,5 +10,4 @@ This is a list of known aircraft, that use this KLN 90B:
 Upcoming:
 * [A2A Simulations - Aerostar 600](https://a2asimulations.com/forum/viewtopic.php?t=76978) 
 * [Ablomis - Tu-154](https://www.patreon.com/ablomis) 
-* [bagolu & MBX Aviation - FR172 Reims Rocket / Cessna R172K Hawk XP](https://flightsim.to/file/42097/rf172-reims-rocket-cessna-r172-hawk-xp-ii) 
 * [KAI 31 - Tu-134](https://forums.flightsimulator.com/t/tu-134-by-kai-31/389415)
