@@ -13,3 +13,5 @@
 * [Hot Swapping and Package Detection](https://github.com/falcon71/kln90b/wiki/Hot-Swapping-and-Package-Detection)
 * [panel.xml customization](https://github.com/falcon71/kln90b/wiki/panel.xml-customization)
 * [RMI](https://github.com/falcon71/kln90b/wiki/RMI)
+# Contributors
+* [Building the KLN-90B](https://github.com/falcon71/kln90b/wiki/Building-the-KLN%E2%80%9090B-from-source)
