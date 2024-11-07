@@ -1,4 +1,4 @@
-The real KLN 90B does not have an integrated autopilot. Therefore, this simulation does include a custom autopilot either. There are different ways how the autopilot can be interfaced with the KLN-90B:
+The real KLN 90B does not have an integrated autopilot. Therefore, this simulation does not include a custom autopilot either. There are different ways how the autopilot can be interfaced with the KLN-90B:
 
 # Follow the needle
 Older and simpler autopilots would simply follow the needle. If the needle is to the right, the aircraft will turn right. This type of autopilot will only work correctly, when roughly on course and will require the pilot to make larger course changes manually. This type of autopilot could be implemented by observing `GPS WP CROSS TRK`
