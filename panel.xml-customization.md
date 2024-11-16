@@ -17,6 +17,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             <FuelComputer>
                 <IsInterfaced>false</IsInterfaced>
                 <Unit>GAL</Unit> <!-- GAL,IMP,L,KG or LB -->
+                <Type>Avgas</Type> <!-- Avgas, JetA1 or JetB -->
                 <FOBTransmitted>true</FOBTransmitted> <!-- false if Fuel On Board must be entered by the pilot manually -->
                 <FuelUsedTransmitted>true</FuelUsedTransmitted> <!-- false if this fuel computer does not transmit Fuel Used -->
             </FuelComputer>
@@ -58,6 +59,8 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 **IsInterfaced**: If set to true, then the OTH 5, OTH 6, OTH 7 and OTH 8 pages will become available.
 
 **Unit**: The unit, the computer uses. GAL,IMP,L,KG or LB
+
+**Type**: The fuel type used when calculating GAL, IMP or L. Defaults to Avgas
 
 **FOBTransmitted**: false if Fuel On Board must be entered by the pilot manually
 
