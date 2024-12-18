@@ -80,3 +80,7 @@ https://en.flightsim.to/file/44350/standard-avionics-suite-for-streamdeck-xl
 
 ccrawford provides files and instructions for 3D printing your own KLN 90B and controlling it with Mobiflight:
 https://github.com/ccrawford/FSHardware/tree/main/KLN%2090B%20GPS
+
+# Popped out window
+
+The screen of the KLN can be popped out to display it on a physical screen. If the text of the popped out window is blurry, then please disable the glow effect on the SET 10 page.
