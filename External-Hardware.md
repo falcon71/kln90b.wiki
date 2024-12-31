@@ -4,7 +4,7 @@ The KLN 90B is controlled entirely with H-Events. The current list of events can
 
 # SPAD.neXt
 
-Go to the extra tab (Plus icon) and select CLIENT EVENTS. The click Add client event -> Standard Client Event. Use the names from the above mentioned H-Events files. The event IDs are the same name, prefixed with H: (e.G. `H:KLN90B_RightCursor_Toggle`). You can then assign the events to buttons.
+Go to the extra tab (Plus icon) and select CLIENT EVENTS. The click Add client event -> Standard Client Event. The Event IDs are the values from the [reference H-Events file](https://github.com/falcon71/kln90b/blob/main/kln90b/HEvents.ts), prefixed with H: (e.G. `H:KLN90B_RightCursor_Toggle`). The name can be any value you like.  You can then assign the events to buttons.
 
 Alternatively, save the following as an .xml file. Then navigate to the extra tab, select the client events tab and click the Import button to import the xml file:
 <details>
