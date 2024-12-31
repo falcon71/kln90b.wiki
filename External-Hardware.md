@@ -4,9 +4,9 @@ The KLN 90B is controlled entirely with H-Events. The current list of events can
 
 # SPAD.neXt
 
-Go to the extra tab and select CLIENT EVENTS. The click Add client event -> Standard Client Event. Use the names from the above mentioned H-Events files. The event IDs are the same name, prefixed with H: (e.G. `H:KLN90B_RightCursor_Toggle`). You can then assign the events to buttons.
+Go to the extra tab (Plus icon) and select CLIENT EVENTS. The click Add client event -> Standard Client Event. Use the names from the above mentioned H-Events files. The event IDs are the same name, prefixed with H: (e.G. `H:KLN90B_RightCursor_Toggle`). You can then assign the events to buttons.
 
-Alternatively, save the following as an .xml file and click the Import button in the SPAD.neXt client event window:
+Alternatively, save the following as an .xml file. Then navigate to the extra tab, select the client events tab and click the Import button to import the xml file:
 <details>
   <summary>KLN90B-SPADneXt-Events.xml</summary>
 
@@ -35,8 +35,9 @@ Alternatively, save the following as an .xml file and click the Import button in
   <CustomClientEvent Name="KLN90B_ApprArm_Push" EventID="H:KLN90B_ApprArm_Push" />
 </CustomClientEvents>
 ```
-
 </details>
+
+You can then use the events by selecting a button of your hardware unit, click Add Event->Button pressed->Add Action->Send simulation event. Search for **KLN** to see the KLN events.
 
 # FSUIPC
 
