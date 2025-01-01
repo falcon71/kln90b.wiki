@@ -82,7 +82,10 @@ https://en.flightsim.to/file/44350/standard-avionics-suite-for-streamdeck-xl
 
 # RealSimGear
 
-The KLN 90B can be used with the [RealSimGear GNS430](https://realsimgear.com/products/realsimgear-gns430-bezel-for-x-plane-realistic-gps-for-your-sim). A video tutorial by Nathan Palmer on how to set up the GNS is available here:
+The KLN 90B can be used with the [RealSimGear GNS430](https://realsimgear.com/products/realsimgear-gns430-bezel-for-x-plane-realistic-gps-for-your-sim). See this video for a demo:
+https://www.youtube.com/watch?v=Im_0-ebD_F4
+
+A video tutorial by Nathan Palmer on how to set up the GNS is available here:
 https://www.youtube.com/watch?v=xxQArEl2_3w
 # 3D Printing
 
