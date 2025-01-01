@@ -39,6 +39,9 @@ Alternatively, save the following as an .xml file. Then navigate to the extra ta
 
 You can then use the events by selecting a button of your hardware unit, click Add Event->Button pressed->Add Action->Send simulation event. Search for **KLN** to see the KLN events.
 
+A video tutorial by Nathan Palmer on how to set up your hardware with SPAD.neXt is available here:
+https://www.youtube.com/watch?v=xxQArEl2_3w
+
 # FSUIPC
 
 You will need to create a `myevents.txt`, which should reside in the same folder as the FSUIPC7.exe. Add the following content:
@@ -77,6 +80,10 @@ The Avionics Suite AxisAndOhs Plugin by Guenseli includes the KLN 90B:
 
 https://en.flightsim.to/file/44350/standard-avionics-suite-for-streamdeck-xl
 
+# RealSimGear
+
+The KLN 90B can be used with the [RealSimGear GNS430](https://realsimgear.com/products/realsimgear-gns430-bezel-for-x-plane-realistic-gps-for-your-sim). A video tutorial by Nathan Palmer on how to set up the GNS is available here:
+https://www.youtube.com/watch?v=xxQArEl2_3w
 # 3D Printing
 
 ccrawford provides files and instructions for 3D printing your own KLN 90B and controlling it with Mobiflight:
