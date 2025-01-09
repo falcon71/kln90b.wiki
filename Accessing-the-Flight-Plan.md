@@ -17,6 +17,8 @@ const activeIdx = plan.activeLateralLeg;
 
 For further details, see the [API documentation](https://microsoft.github.io/msfs-avionics-mirror/docs/framework/classes/FlightPlanner).
 
+This flight plan must only be read. Any changes made by you may get overwritten again with the actual internal flight plan of the KLN 90B.
+
 Please note, that just like the real KLN, only the name and the coordinates will be available for waypoints, most other fields will be empty.
 
 Just like the real KLN, the missed approach path will not be transmitted, before reaching the MAP. Also, waypoints before or after an arc will not be available.
