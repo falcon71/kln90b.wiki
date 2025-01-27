@@ -11,6 +11,7 @@
 * [CDI/HSI](https://github.com/falcon71/kln90b/wiki/CDI--HSI)
 * [External Annunciators](https://github.com/falcon71/kln90b/wiki/External-Annunciators)
 * [Hot Swapping and Package Detection](https://github.com/falcon71/kln90b/wiki/Hot-Swapping-and-Package-Detection)
+* [Flight Plan](https://github.com/falcon71/kln90b/wiki/Accessing-the-Flight-Plan)
 * [panel.xml customization](https://github.com/falcon71/kln90b/wiki/panel.xml-customization)
 * [RMI](https://github.com/falcon71/kln90b/wiki/RMI)
 # Contributors
