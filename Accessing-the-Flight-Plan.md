@@ -1,6 +1,3 @@
-> [!NOTE]  
-> This feature is only available with 1.5 beta 7 or later
-
 The real KLN 90B transmits basic flight plan data via RS-232. This data can be used to display the flight plan on external moving maps. To access the flight plan of this KLN, your code needs to be written in Javascript and you will need to use the [MSFS Avionics Framework](https://microsoft.github.io/msfs-avionics-mirror/docs/intro/).
 
 Use this code to retrieve the flight plan:
