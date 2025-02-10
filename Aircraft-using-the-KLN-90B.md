@@ -3,6 +3,7 @@ This is a list of known aircraft, that use this KLN 90B:
 * [bagolu - Cessna 172 Bush Kit](https://flightsim.to/file/12387/cessna-172-bush-kit) 
 * [bagolu - Cessna 172 Tail dragger](https://flightsim.to/file/12978/cessna-172-tail-dragger) 
 * [bagolu & MBX Aviation - FR172 Reims Rocket / Cessna R172K Hawk XP](https://flightsim.to/file/42097/rf172-reims-rocket-cessna-r172-hawk-xp-ii) 
+* [Bgaurant - Fokker F27-MK500 ](https://flightsim.to/file/84997/fokker-f27-mk500)
 * [Black Square - Duke Bundle](https://www.justflight.com/product/black-square-piston-turbine-duke-bundle)
 * [Black Square - Piston Duke](https://www.justflight.com/product/black-square-piston-duke)
 * [Black Square - Turbine Duke](https://www.justflight.com/product/black-square-turbine-duke)
