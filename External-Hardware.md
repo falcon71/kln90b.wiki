@@ -1,6 +1,6 @@
 This page gives some guidance on how to control the KLN 90B with external hardware.
 
-The KLN 90B is controlled entirely with H-Events. The current list of events can be found [here](https://github.com/falcon71/kln90b/blob/main/kln90b/HEvents.ts).
+The KLN 90B is controlled entirely with H-Events. The current list of events can be found [here](https://github.com/falcon71/kln90b/blob/main/kln90b/HEvents.ts). Additionally the LVar `L:KLN90B_Brightness` is writable and can be driven with an axis.
 
 # SPAD.neXt
 
@@ -16,6 +16,8 @@ Alternatively, save the following as an .xml file. Then navigate to the extra ta
   <CustomClientEvent Name="KLN90B_Brt_Inc" EventID="H:KLN90B_Brt_Inc" />
   <CustomClientEvent Name="KLN90B_Brt_Dec" EventID="H:KLN90B_Brt_Dec" />
   <CustomClientEvent Name="KLN90B_Power_Toggle" EventID="H:KLN90B_Power_Toggle" />
+  <CustomClientEvent Name="KLN90B_Power_On" EventID="H:KLN90B_Power_On" />
+  <CustomClientEvent Name="KLN90B_Power_Off" EventID="H:KLN90B_Power_Off" />
   <CustomClientEvent Name="KLN90B_MSG_Push" EventID="H:KLN90B_MSG_Push" />
   <CustomClientEvent Name="KLN90B_DCT_Push" EventID="H:KLN90B_DCT_Push" />
   <CustomClientEvent Name="KLN90B_CLR_Push" EventID="H:KLN90B_CLR_Push" />
@@ -50,6 +52,8 @@ You will need to create a `myevents.txt`, which should reside in the same folder
 
 ```
 KLN90B_Power_Toggle#(>H:KLN90B_Power_Toggle)
+KLN90B_Power_On#(>H:KLN90B_Power_On)
+KLN90B_Power_Off#(>H:KLN90B_Power_Off)
 KLN90B_RightScan_Toggle#(>H:KLN90B_RightScan_Toggle)
 KLN90B_LeftCursor_Toggle#(>H:KLN90B_LeftCursor_Toggle)
 KLN90B_RightCursor_Toggle#(>H:KLN90B_RightCursor_Toggle)
@@ -94,4 +98,4 @@ https://github.com/ccrawford/FSHardware/tree/main/KLN%2090B%20GPS
 
 # Popped out window
 
-The screen of the KLN can be popped out to display it on a physical screen. If the text of the popped out window is blurry, then please disable the glow effect on the SET 10 page.
+The screen of the KLN can be popped out to display it on a physical screen. If the text of the popped out window is blurry, then please disable the glow effect on the [SET 10 page](https://github.com/falcon71/kln90b/wiki/SET-10-Page).
