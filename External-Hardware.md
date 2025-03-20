@@ -1,6 +1,6 @@
 This page gives some guidance on how to control the KLN 90B with external hardware.
 
-The KLN 90B is controlled entirely with H-Events. The current list of events can be found [here](https://github.com/falcon71/kln90b/blob/main/kln90b/HEvents.ts). Additionally the LVar `L:KLN90B_Brightness` is writable and can be driven with an axis.
+The KLN 90B is controlled entirely with H-Events. The current list of events can be found [here](https://github.com/falcon71/kln90b/blob/main/kln90b/HEvents.ts). Additionally the LVar `L:KLN90B_Brightness` (Decimal, value range 0 to 1) is writable and can be driven with an axis.
 
 # SPAD.neXt
 
