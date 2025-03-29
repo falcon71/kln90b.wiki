@@ -9,4 +9,5 @@ By default, there will be a subtle glow effect. This looks good in the in-sim 3D
 ## Procs
 The real KLN-90B is only certified for B-RNAV, thus the navigation database will not contain any procedures with an RNP less than 5. This means, the real unit contains no RNAV procedures. This database is simulated with the REAL setting. Turning it to PRNAV will include RNAV procedures with an RNP down to 1.
 
-Please mind, that the RPN data for this is currently only available with the default navigation data and not with Navigraph.
+> [!NOTE]  
+> This feature does not work well with Navigraph navdata, as they only code the RNP value for true RNP procedures, not RNAV procedures which should be filtered as well. It is recommended to use the default navdata if you wish to simulate a realistic database.
