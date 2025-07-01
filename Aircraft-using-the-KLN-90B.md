@@ -1,5 +1,5 @@
 This is a list of known aircraft, that use this KLN 90B:
-* [A2A Simulations - Aerostar 600](https://a2asimulations.com/product/accu-sim-aerostar-600-msfs-2024/) 
+* [A2A Simulations - Accu-Sim Aerostar 600](https://a2asimulations.com/product/accu-sim-aerostar-600-msfs-2024/) 
 * [A2A Simulations - Accu-Sim Comanche](https://a2asimulations.com/product/accu-sim-comanche-msfs/)
 * [bagolu - Cessna 172 Bush Kit](https://flightsim.to/file/12387/cessna-172-bush-kit) 
 * [bagolu - Cessna 172 Tail dragger](https://flightsim.to/file/12978/cessna-172-tail-dragger) 
