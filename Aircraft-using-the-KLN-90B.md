@@ -14,4 +14,6 @@ This is a list of known aircraft, that use this KLN 90B:
 Upcoming:
 * [Ablomis - Tu-154](https://www.patreon.com/ablomis) 
 * [Black Square - Caravan Professional](https://www.justflight.com/articles/new-black-square-msfs-aircraft-in-the-works-november-2024) 
+* [Helix Collective - Ka-26](https://discord.gg/JgZtnGj3) 
+* [Helix Collective - Ka-27/32](https://discord.gg/JgZtnGj3) 
 * [KAI 31 - Tu-134](https://forums.flightsimulator.com/t/tu-134-by-kai-31/389415)
