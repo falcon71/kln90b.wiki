@@ -5,8 +5,7 @@ This page describes how to build the KLN-90B project from the source code.
 
 1. [NodeJS](https://nodejs.org/) must be installed.
 2. Clone this project
-3. The [current version of the KLN 90B](https://github.com/falcon71/kln90b/releases/latest) needs to be installed in your community folder
-4. Run npm build in the project folder. Set the environment variable `buildTargetDir` to the KLN package in the community folder (If it is not set, then the package will be generated in the build folder in the project). An example run configuration for PHPStorm looks like this:
+3. Run npm build in the project folder. Set the environment variable `buildTargetDir` to the KLN package in the community folder (If it is not set, then the package will be generated in the build folder in the project). An example run configuration for PHPStorm looks like this:
 
 ![image](https://github.com/user-attachments/assets/fbe0c07a-4169-44ea-ab06-e7a44d83fa71)
 
