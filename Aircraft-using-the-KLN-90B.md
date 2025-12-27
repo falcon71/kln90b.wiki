@@ -1,9 +1,10 @@
 This is a list of known aircraft, that use this KLN 90B:
 * [A2A Simulations - Accu-Sim Aerostar 600](https://a2asimulations.com/product/accu-sim-aerostar-600-msfs-2024/) 
 * [A2A Simulations - Accu-Sim Comanche](https://a2asimulations.com/product/accu-sim-comanche-msfs/)
-* [bagolu - Cessna 172 Bush Kit](https://flightsim.to/file/12387/cessna-172-bush-kit) 
-* [bagolu - Cessna 172 Tail dragger](https://flightsim.to/file/12978/cessna-172-tail-dragger) 
-* [bagolu & MBX Aviation - FR172 Reims Rocket / Cessna R172K Hawk XP](https://flightsim.to/file/42097/rf172-reims-rocket-cessna-r172-hawk-xp-ii) 
+* [bagolu - Cessna 172 Bush Kit](https://www.bagolu.com/mods/planes/bagolu-c172-bushkit/) 
+* [bagolu - Cessna 172 M/N](https://www.bagolu.com/mods/planes/bagolu-c172-m-n/) 
+* [bagolu - Cessna 172 Tail dragger](https://www.bagolu.com/mods/planes/bagolu-c172-taildragger/) 
+* [bagolu & MBX Aviation - FR172 Reims Rocket / Cessna R172K Hawk XP](https://www.bagolu.com/mods/planes/bagolu-c172-reimsrocket/) 
 * [Bgaurant - Fokker F27-MK500 ](https://flightsim.to/file/84997/fokker-f27-mk500)
 * [Black Square - Baron & Bonanza Professional Bundle](https://www.justflight.com/product/black-square-baron-and-bonanza-professional-bundle)
 * [Black Square - Baron Professional](https://www.justflight.com/product/black-square-baron-professional)
