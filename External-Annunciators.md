@@ -31,4 +31,4 @@ Bind the lights to the following conditions:
 
 **GPS/APR** Bind to `KLN90B_ApprArm_Push`. Set `Input.ExternalSwitches.AppArmSwitchInstalled` in the [[panel.xml|panel.xml-customization]] to true if this switch is installed in the cockpit.
 
-**OBS/LEG** Bind to `K:GPS_OBS` **Important**: `Input.ExternalSwitches.LegObsSwitchInstalled` in the [[panel.xml|panel.xml-customization]] must be set to true. This will disable mode switching via the KLN 90B.
+**OBS/LEG** Bind to `K:GPS_OBS` **Important**: `Input.ExternalSwitches.LegObsSwitchInstalled` in the [[panel.xml|panel.xml-customization]] must be set to true. This will disable mode switching via the MOD pages in the KLN 90B.
