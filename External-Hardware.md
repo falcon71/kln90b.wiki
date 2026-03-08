@@ -97,5 +97,7 @@ ccrawford provides files and instructions for 3D printing your own KLN 90B and c
 https://github.com/ccrawford/FSHardware/tree/main/KLN%2090B%20GPS
 
 # Popped out window
+> [!NOTE]  
+> The glow effect no longer causes rendering issues since version 2.1.0 and the user setting has been removed.
 
 The screen of the KLN can be popped out to display it on a physical screen. If the text of the popped out window is blurry, then please disable the glow effect on the [SET 10 page](https://github.com/falcon71/kln90b/wiki/SET-10-Page).
