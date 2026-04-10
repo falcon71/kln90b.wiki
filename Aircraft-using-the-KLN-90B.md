@@ -5,6 +5,7 @@ This is a list of known aircraft, that use this KLN 90B:
 * [bagolu - Cessna 172 M/N](https://www.bagolu.com/mods/planes/bagolu-c172-m-n/) 
 * [bagolu - Cessna 172 Tail dragger](https://www.bagolu.com/mods/planes/bagolu-c172-taildragger/) 
 * [bagolu & MBX Aviation - FR172 Reims Rocket / Cessna R172K Hawk XP](https://www.bagolu.com/mods/planes/bagolu-c172-reimsrocket/) 
+* [bagolu - I.C.P. Savannah S](https://www.bagolu.com/mods/planes/bagolu-savannahs/) 
 * [Bgaurant - Fokker F27-MK500 ](https://flightsim.to/file/84997/fokker-f27-mk500)
 * [Black Square - Baron & Bonanza Professional Bundle](https://www.justflight.com/product/black-square-baron-and-bonanza-professional-bundle)
     * [Black Square - Baron Professional](https://www.justflight.com/product/black-square-baron-professional)
