@@ -2,7 +2,7 @@ This is a list of known aircraft, that use this KLN 90B:
 * [A2A Simulations - Accu-Sim Aerostar 600](https://a2asimulations.com/product/accu-sim-aerostar-600-msfs-2024/) 
 * [A2A Simulations - Accu-Sim Comanche](https://a2asimulations.com/product/accu-sim-comanche-msfs/)
 * [bagolu - Cessna 172 Bush Kit](https://www.bagolu.com/mods/planes/bagolu-c172-bushkit/) 
-* [bagolu - Cessna 172M](https://flightsim.to/addon/108482/cessna-172m/) 
+* [bagolu - Cessna 172M](https://www.bagolu.com/mods/planes/bagolu-c172-m/) 
 * [bagolu - Cessna 172 Tail dragger](https://www.bagolu.com/mods/planes/bagolu-c172-taildragger/) 
 * [bagolu & MBX Aviation - FR172 Reims Rocket / Cessna R172K Hawk XP](https://www.bagolu.com/mods/planes/bagolu-c172-reimsrocket/) 
 * [bagolu - I.C.P. Savannah S](https://www.bagolu.com/mods/planes/bagolu-savannahs/) 
