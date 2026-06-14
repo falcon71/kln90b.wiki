@@ -22,6 +22,7 @@ This is a list of known aircraft, that use this KLN 90B:
 Upcoming:
 * [A2A Simulations - Accu-Sim Legacy RG550](https://a2asimulations.com/forum/viewtopic.php?t=79663) 
 * [Ablomis - Tu-154](https://www.patreon.com/ablomis) 
+* [Black Square - Commander 114](https://www.justflight.com/product/black-square-commander-114)
 * [Helix Collective - Ka-26](https://discord.gg/JgZtnGj3) 
 * [Helix Collective - Ka-27/32](https://discord.gg/JgZtnGj3) 
 * [NextGen Simulations - EMB-110 v2](https://nextgensim.com.co/news/development-update-end-of-2025-beginning-of-2026/) 
