@@ -16,6 +16,7 @@ This is a list of known aircraft, that use this KLN 90B:
 * [Black Square - Duke Bundle](https://www.justflight.com/product/black-square-piston-turbine-duke-bundle)
     * [Black Square - Piston Duke](https://www.justflight.com/product/black-square-piston-duke)
     * [Black Square - Turbine Duke](https://www.justflight.com/product/black-square-turbine-duke)
+* [NextGen Simulations - EMB-110 v2](https://nextgensim.com.co/Products/E110FS24) 
 * [Sal1800 - Cessna T206H](https://flightsim.to/file/75081/cessna-t206h)
 
 
@@ -25,4 +26,3 @@ Upcoming:
 * [Black Square - Commander 114](https://www.justflight.com/product/black-square-commander-114)
 * [Helix Collective - Ka-26](https://discord.gg/JgZtnGj3) 
 * [Helix Collective - Ka-27/32](https://discord.gg/JgZtnGj3) 
-* [NextGen Simulations - EMB-110 v2](https://nextgensim.com.co/news/development-update-end-of-2025-beginning-of-2026/) 
