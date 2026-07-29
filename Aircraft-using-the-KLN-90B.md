@@ -13,6 +13,7 @@ This is a list of known aircraft, that use this KLN 90B:
 * [Black Square - Caravan Professional Bundle](https://www.justflight.com/product/black-square-caravan-professional-bundle)
     * [Black Square - Caravan Professional - Amphibian & Cargo](https://www.justflight.com/product/black-square-caravan-professional-amphibian-and-cargo)
     * [Black Square - Caravan Professional - Passenger](https://www.justflight.com/product/black-square-caravan-professional-passenger)
+* [Black Square - Commander 114](https://www.justflight.com/product/black-square-commander-114)
 * [Black Square - Duke Bundle](https://www.justflight.com/product/black-square-piston-turbine-duke-bundle)
     * [Black Square - Piston Duke](https://www.justflight.com/product/black-square-piston-duke)
     * [Black Square - Turbine Duke](https://www.justflight.com/product/black-square-turbine-duke)
@@ -23,6 +24,5 @@ This is a list of known aircraft, that use this KLN 90B:
 Upcoming:
 * [A2A Simulations - Accu-Sim Legacy RG550](https://a2asimulations.com/forum/viewtopic.php?t=79663) 
 * [Ablomis - Tu-154](https://www.patreon.com/ablomis) 
-* [Black Square - Commander 114](https://www.justflight.com/product/black-square-commander-114)
 * [Helix Collective - Ka-26](https://discord.gg/JgZtnGj3) 
 * [Helix Collective - Ka-27/32](https://discord.gg/JgZtnGj3) 
