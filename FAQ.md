@@ -6,8 +6,8 @@
 
 ## It takes a long time until a GPS signal is acquired
 
-If you have not used the KLN in the past three months (or ever), it will need to search the entire sky for valid GPS
-satelites . Afterwards, this catalogue will be saved, so the next time will be faster.
+If you have not used the KLN in the past six months (or ever), it will need to search the entire sky for valid GPS
+satellites. Afterwards, the catalogue will be saved, so the next time will be faster.
 The KLN 90B also remembers your last position. If this differs from you actual position, GPS acquisition will take
 longer.
 In this case, enter your position on the SET 1 page.
