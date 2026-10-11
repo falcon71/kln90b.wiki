@@ -23,7 +23,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             </FuelComputer>
             <ExternalSwitches>
                 <LegObsSwitchInstalled>false</LegObsSwitchInstalled> <!-- true, when an external switch is installed, that toggles between LEG/OBS mode. Recommended for approaches. -->
-                <AppArmSwitchInstalled>false</AppArmSwitchInstalled> <!-- true, when an external switch is installed, that arms approach mode. Required for approach approval. -->
+                <AppArmSwitchInstalled>false</AppArmSwitchInstalled> <!-- true, when an external switch is installed, that arms approach mode. Required for approach approval. Without it, the unit has no APT 8 page and cannot load approaches. -->
             </ExternalSwitches>
         </Input>
         <Output>
@@ -68,6 +68,8 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 
 ### ExternalSwitches
 **LegObsSwitchInstalled**: If set to true, the MOD 1 and MOD 2 pages become readonly and an external switch must to used to toggle between the LEG and OBS mode. Use `GPS OBS ACTIVE` to toggle between OBS and LEG mode. For more details, see [[External Annunciators|External-Annunciators]].
+
+**AppArmSwitchInstalled**: Must be set to true for the APT 8 page to be available.
 
 ## Output
 **ObsTarget**: If set to 1 or 2, then the current OBS value is written using the `VOR1_SET` or `VOR2_SET` K Event. You may change this value on the fly by writing `L:KLN90B_ObsTarget`.
