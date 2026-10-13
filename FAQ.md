@@ -48,3 +48,6 @@ If you use Navigraph, please see these instructions on how to update the nav dat
 https://forum.navigraph.com/t/faq-msfs-how-to-install-update-the-navigraph-navdata-installer/4135
 
 Otherwise, the Asobo updates will be applied automatically when available, no further steps are required in the KLN.
+
+## Where are ILS approaches?
+The database only includes non-precision approaches, so no ILS approaches can be selected. The KLN 90B is a unit from the 90s and precision approaches were expected to be flown with raw data only back in the day.
