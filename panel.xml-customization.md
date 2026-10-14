@@ -8,7 +8,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
         <Input>
             <AltimeterInterfaced>true</AltimeterInterfaced> <!-- true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true  -->
             <ObsSource>1</ObsSource> <!-- 0 to disable, otherwise 1 or 2. Required for approach approval. Synced with L:KLN90B_ObsSource -->
-            <HeadingInput>false</HeadingInput> <!-- true, when the KLN receives heading input -->
+            <HeadingInput>false</HeadingInput>  <!-- true, when the KLN receives heading input. Needed for roll steering and HDG up. Synced with L:KLN90B_HeadingInput -->
             <ElectricitySimVar>CIRCUIT ON:1</ElectricitySimVar> <!-- this boolean SimVar will be used to determine if the KLN 90B receives electricity.If an index is used, it is synced with L:KLN90B_ElectricitySimVarIndex -->
             <Airdata>
                 <IsInterfaced>false</IsInterfaced> <!-- Will also provide altitude data -->
@@ -46,7 +46,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 
 **ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg. You may change this value on the fly by writing `L:KLN90B_ObsSource`.
 
-**HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations.
+**HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations. Heading input is required for [roll-steering](https://github.com/falcon71/kln90b/wiki/Autopilot#roll-steering). You may change this value on the fly by writing `L:KLN90B_HeadingInput`.
 
 **ElectricitySimVar**: If specified, the KLN 90B will check this boolean SimVar for electricity. If the value is 0, then no electricity will be available and the KLN 90B will stay or turn off. If this is an indexed value (seperated by a colon), then the index may be changed on the fly by writing `L:KLN90B_ElectricitySimVarIndex`.
 
