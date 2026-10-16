@@ -4,3 +4,6 @@ The values are:
 - 0: Flagged
 - 1: TO
 - 2: FROM
+
+# Analog vs ARINC 429
+`GPS WP CROSS TRK` simulates a filtered analog output that is suitable for a mechanical CDI/HSI. If your aircraft uses a digital CDI/HSI, you may want to use `L:KLN90B_XTK` instead. This simulates an unfiltered, digital ARINC 429 signal. The unit type is NM, positive means fly left.
