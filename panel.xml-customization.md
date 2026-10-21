@@ -3,12 +3,12 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 <PlaneHTMLConfig>
     <Instrument>
         <Name>KLN90B</Name>
-        <BasePath>html_ui/Pages/VCockpit/Instruments/NavSystems/GPS/KLN90B</BasePath><!-- Only needed, if you bundle the KLN with your aircraft. No trailing slashes -->
+        <!-- An invalid value is not used: the unit falls back to the default and lists the value on a message at start-up -->
         <VFROnly>false</VFROnly> <!-- true, if this instrument is not rated for IFR -->
         <Input>
             <AltimeterInterfaced>true</AltimeterInterfaced> <!-- true if the altimeter is interfaced via gray code. Required for IFR. Irrelevant when Airdata.IsInterfaced is set to true  -->
             <ObsSource>1</ObsSource> <!-- 0 to disable, otherwise 1 or 2. Required for approach approval. Synced with L:KLN90B_ObsSource -->
-            <HeadingInput>false</HeadingInput>  <!-- true, when the KLN receives heading input. Needed for roll steering and HDG up. Synced with L:KLN90B_HeadingInput -->
+            <HeadingInput>false</HeadingInput> <!-- true, when the KLN receives heading input from PLANE HEADING DEGREES GYRO. Instead of true, the name of another SimVar in degrees, like L:MY_GYRO_HEADING, for a custom gyro. Needed for roll steering and HDG up. Synced with L:KLN90B_HeadingInput -->
             <ElectricitySimVar>CIRCUIT ON:1</ElectricitySimVar> <!-- this boolean SimVar will be used to determine if the KLN 90B receives electricity.If an index is used, it is synced with L:KLN90B_ElectricitySimVarIndex -->
             <Airdata>
                 <IsInterfaced>false</IsInterfaced> <!-- Will also provide altitude data -->
@@ -28,8 +28,8 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
         </Input>
         <Output>
             <ObsTarget>0</ObsTarget> <!-- 0 to disable. If 1 or 2 is set, the KLN writes the OBS to this device. Synced with L:KLN90B_ObsTarget -->
-            <AltitudeAlertEnabled>false</AltitudeAlertEnabled> <!-- false if altitude alert is disabled completely. even if true, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml-->
-            <WriteGPSSimVars>true</WriteGPSSimVars> <!-- if true, the KLN90 will write various GPS SimVars, which can be used for the HSI, RMI etc.  Synced with L:KLN90B_WriteGpsSimvars -->
+            <AltitudeAlertEnabled>false</AltitudeAlertEnabled> <!-- false if altitude alert is disabled completely. even if true, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml. The SET 9 volume is in L:KLN90B_AlertVolume (0 to 99), for an RTPC on both sounds-->
+            <WriteGPSSimVars>true</WriteGPSSimVars> <!-- if true, the KLN90 will write various GPS SimVars, which can be used for the HSI, RMI etc. Synced with L:KLN90B_WriteGpsSimvars -->
         </Output>
     </Instrument>
 </PlaneHTMLConfig>
@@ -46,7 +46,10 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 
 **ObsSource**: disabled with 0. Otherwise it will read `Nav OBS:1` or `Nav OBS:2` for the current OBS setting. The KLN 90B will warn the user if the current OBS setting is not correct for the current leg. You may change this value on the fly by writing `L:KLN90B_ObsSource`.
 
-**HeadingInput**: If set to true, then the NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations. Heading input is required for [roll-steering](https://github.com/falcon71/kln90b/wiki/Autopilot#roll-steering). You may change this value on the fly by writing `L:KLN90B_HeadingInput`.
+**HeadingInput**: `false`: No heading is interfaced. NAV 5 cannot be oriented to the aircraft heading, and [roll-steering](https://github.com/falcon71/kln90b/wiki/Autopilot#roll-steering) will be unavailable.  
+`true`: The NAV 5 map can be oriented to the aircraft heading. The heading will also be used for wind calculations. The heading input will be read from the Simvar `PLANE HEADING DEGREES GYRO`.  
+`A Simvar instead of true/false`: Same as true, but this Simvar will be read for heading input instead of the default. The Simvar is expected to be in degrees (0-359.99).  
+You can turn heading input on and off on the fly by writing `L:KLN90B_HeadingInput`. The Simvar value will be kept.
 
 **ElectricitySimVar**: If specified, the KLN 90B will check this boolean SimVar for electricity. If the value is 0, then no electricity will be available and the KLN 90B will stay or turn off. If this is an indexed value (seperated by a colon), then the index may be changed on the fly by writing `L:KLN90B_ElectricitySimVarIndex`.
 
@@ -74,7 +77,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
 ## Output
 **ObsTarget**: If set to 1 or 2, then the current OBS value is written using the `VOR1_SET` or `VOR2_SET` K Event. You may change this value on the fly by writing `L:KLN90B_ObsTarget`.
 
-**AltitudeAlertEnabled**: If set to false, the SET 9 page will display FEATURE DISABLED. Note: In order to use the altitude alerter, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml
+**AltitudeAlertEnabled**: If set to false, the SET 9 page will display FEATURE DISABLED. Note: In order to use the altitude alerter, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml. `L:KLN90B_AlertVolume` holds the pilot selected volume, the range is 0-99.
 
 **WriteGPSSimVars**: If set to true, the following GPS SimVars are written:
 * `GPS OVERRIDDEN`
