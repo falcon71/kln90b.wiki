@@ -35,6 +35,8 @@ Alternatively, save the following as an .xml file. Then navigate to the extra ta
   <CustomClientEvent Name="KLN90B_RightSmallKnob_Right" EventID="H:KLN90B_RightSmallKnob_Right" />
   <CustomClientEvent Name="KLN90B_RightScan_Toggle" EventID="H:KLN90B_RightScan_Toggle" />
   <CustomClientEvent Name="KLN90B_ApprArm_Push" EventID="H:KLN90B_ApprArm_Push" />
+  <CustomClientEvent Name="KLN90B_LeftKeyboard_Toggle" EventID="H:KLN90B_LeftKeyboard_Toggle" />
+  <CustomClientEvent Name="KLN90B_RightKeyboard_Toggle" EventID="H:KLN90B_RightKeyboard_Toggle" />
 </CustomClientEvents>
 ```
 </details>
@@ -57,6 +59,8 @@ KLN90B_Power_Off#(>H:KLN90B_Power_Off)
 KLN90B_RightScan_Toggle#(>H:KLN90B_RightScan_Toggle)
 KLN90B_LeftCursor_Toggle#(>H:KLN90B_LeftCursor_Toggle)
 KLN90B_RightCursor_Toggle#(>H:KLN90B_RightCursor_Toggle)
+KLN90B_LeftKeyboard_Toggle#(>H:KLN90B_LeftKeyboard_Toggle)
+KLN90B_RightKeyboard_Toggle#(>H:KLN90B_RightKeyboard_Toggle)
 KLN90B_DCT_Push#(>H:KLN90B_DCT_Push)
 KLN90B_CLR_Push#(>H:KLN90B_CLR_Push)
 KLN90B_ENT_Push#(>H:KLN90B_ENT_Push)
