@@ -23,7 +23,7 @@ This is caused by a glow effect. It looks fine in 3D cockpits, but causes the po
 
 ### KLN Version 2.x (FS2024)
 
-The EFB flight plan can be sent to the KLN by pressing "send to avionics". 
+The EFB flight plan can be sent to the KLN by pressing "send to avionics". The KLN removes procedures when it is turned off, so it is suggested to only load the route when the unit is turned on. Procedures are only loaded if they are actually supported by the KLN-90B and when they fully fit into the waypoint limit.
 
 ### KLN Version 1.x (FS2020)
 
