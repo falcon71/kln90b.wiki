@@ -51,3 +51,6 @@ Otherwise, the Asobo updates will be applied automatically when available, no fu
 
 ## Where are ILS approaches?
 The database only includes non-precision approaches, so no ILS approaches can be selected. The KLN 90B is a unit from the 90s and precision approaches were expected to be flown with raw data only back in the day.
+
+## The self-test page flashes TEST FAIL
+This means there was an error initializing the unit. It rarely happens that loading the simulator navigation data fails. Please turn off the KLN 90B and turn it on again to see if the failure goes away. If the `TEST FAIL` message is displayed again, then please restart the simulator session.
