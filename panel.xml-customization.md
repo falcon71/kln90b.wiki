@@ -13,7 +13,10 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             <Airdata>
                 <IsInterfaced>false</IsInterfaced> <!-- Will also provide altitude data -->
                 <BaroSource>0</BaroSource> <!-- 1 or 2 if the baro setting of the respective altimeter is transmitted -->
+                <Interface>RS232</Interface> <!-- RS232 or ARINC429, how the air data computer is wired. Only used by the failure simulation -->
             </Airdata>
+            <ObsInterface>Analog</ObsInterface> <!-- Analog (the OBS resolver of the CDI/HSI) or ARINC429 (an EFIS). Only used by the failure simulation -->
+            <HeadingInterface>ARINC429</HeadingInterface> <!-- ARINC429 or RS232, how the heading input is wired. Only used by the failure simulation -->
             <FuelComputer>
                 <IsInterfaced>false</IsInterfaced>
                 <Unit>GAL</Unit> <!-- GAL,IMP,L,KG or LB -->
@@ -30,6 +33,14 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             <ObsTarget>0</ObsTarget> <!-- 0 to disable. If 1 or 2 is set, the KLN writes the OBS to this device. Synced with L:KLN90B_ObsTarget -->
             <AltitudeAlertEnabled>false</AltitudeAlertEnabled> <!-- false if altitude alert is disabled completely. even if true, you will need to include an AvionicSounds entry for kln_short_beep and kln_long_beep in your sound.xml. The SET 9 volume is in L:KLN90B_AlertVolume (0 to 99), for an RTPC on both sounds-->
             <WriteGPSSimVars>true</WriteGPSSimVars> <!-- if true, the KLN90 will write various GPS SimVars, which can be used for the HSI, RMI etc. Synced with L:KLN90B_WriteGpsSimvars -->
+            <RmiInterface>OBI</RmiInterface> <!-- OBI or ARINC429, how the RMI receives L:KLN90B_GPS_WP_BEARING. Only used by the failure simulation -->
+            <DataInterface>ARINC429</DataInterface> <!-- ARINC429 or RS232, how an EFIS, distance indicator or moving map receives position, distance, waypoints and the flight plan. Only used by the failure simulation -->
+            <ExternalAnnunciators> <!-- true for each remote lamp the aircraft has. Only an installed lamp can fail in the failure simulation; the outputs are written either way -->
+                <MsgInstalled>false</MsgInstalled> <!-- L:KLN90B_MsgLight -->
+                <WptInstalled>false</WptInstalled> <!-- L:KLN90B_WptLight -->
+                <ArmInstalled>false</ArmInstalled> <!-- GPS APPROACH MODE 1. Requires Input.ExternalSwitches.AppArmSwitchInstalled -->
+                <ActvInstalled>false</ActvInstalled> <!-- GPS APPROACH MODE 2. Not with VFROnly -->
+            </ExternalAnnunciators>
         </Output>
     </Instrument>
 </PlaneHTMLConfig>
@@ -126,3 +137,16 @@ Since the KLN 90B cannot output vertical information, the following SimVars are 
 Additionally, the device will sync FPL 0 back to the internal simulator flightplan if this setting is true. You may change this value on the fly by writing `L:KLN90B_WriteGpsSimvars`.
 
 Please create an issue if you are missing a GPS SimVar.
+
+### Interfaces (failure simulation only)
+
+These keys describe how the KLN 90B is wired in your aircraft. The failure simulation uses them to decide which outputs and inputs a failed interface takes with it. The defaults suit most aircraft.
+
+| Key | Values | Default | Meaning |
+|---|---|---|---|
+| `Input.Airdata.Interface` | `RS232`, `ARINC429` | `RS232` | How the air data computer is wired (only with `Input.Airdata.IsInterfaced`). The baro always comes over RS-232 |
+| `Input.ObsInterface` | `Analog`, `ARINC429` | `Analog` | The selected course: the OBS resolver of the CDI/HSI, or an EFIS |
+| `Input.HeadingInterface` | `ARINC429`, `RS232` | `ARINC429` | How the heading input is wired (EFIS or KA 90, or an RS-232 converter) |
+| `Output.RmiInterface` | `OBI`, `ARINC429` | `OBI` | How the RMI receives `L:KLN90B_GPS_WP_BEARING` |
+| `Output.DataInterface` | `ARINC429`, `RS232` | `ARINC429` | How an EFIS, distance indicator or moving map receives position, distance, waypoints and the flight plan |
+| `Output.ExternalAnnunciators.Installed` | `true`, `false` | `false` | Defines if the light is installed. A light can only fail if it is marked as installed. See [External Annunciators](https://github.com/falcon71/kln90b/wiki/External-Annunciators) for details |
