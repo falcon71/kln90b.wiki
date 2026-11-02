@@ -149,4 +149,4 @@ These keys describe how the KLN 90B is wired in your aircraft. The failure simul
 | `Input.HeadingInterface` | `ARINC429`, `RS232` | `ARINC429` | How the heading input is wired (EFIS or KA 90, or an RS-232 converter) |
 | `Output.RmiInterface` | `OBI`, `ARINC429` | `OBI` | How the RMI receives `L:KLN90B_GPS_WP_BEARING` |
 | `Output.DataInterface` | `ARINC429`, `RS232` | `ARINC429` | How an EFIS, distance indicator or moving map receives position, distance, waypoints and the flight plan |
-| `Output.ExternalAnnunciators.Installed` | `true`, `false` | `false` | Defines if the light is installed. A light can only fail if it is marked as installed. See [External Annunciators](https://github.com/falcon71/kln90b/wiki/External-Annunciators) for details |
+| `Output.ExternalAnnunciators.*Installed` | `true`, `false` | `false` | Defines if the light is installed. A light can only fail if it is marked as installed. See [External Annunciators](https://github.com/falcon71/kln90b/wiki/External-Annunciators) for details |
