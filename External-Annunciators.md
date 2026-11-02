@@ -23,7 +23,23 @@ Bind the lights to the following conditions:
 
 **WPT** `L:KLN90B_WptLight` = 1
 
-`GPS APPROACH MODE` will be set to 3 during light test when the self test page is shown. This signals, that ARM and ACTV should both be lit. It will not be set to 3 during normal operation. Alternatively, you can check `L:KLN90B_AnnunTest` to light up all lights during self-test.
+`GPS APPROACH MODE` will be set to 3 during light test when the self test page is shown. This signals, that ARM and ACTV should both be lit. It will not be set to 3 during normal operation. 
+
+> [!WARNING] 
+> `L:KLN90B_AnnunTest` is deprecated and should not be used anymore.
+
+Please mark any interfaced light in your aircraft as installed in the [panel.xml](https://github.com/falcon71/kln90b/wiki/panel.xml-customization). A light will only be included in the failure simulation if it is declared:
+
+```xml
+   <Output>
+        <ExternalAnnunciators>
+            <MsgInstalled>false</MsgInstalled>   <!-- L:KLN90B_MsgLight -->
+            <WptInstalled>false</WptInstalled>   <!-- L:KLN90B_WptLight -->
+            <ArmInstalled>false</ArmInstalled>   <!-- GPS APPROACH MODE 1; needs AppArmSwitchInstalled -->
+            <ActvInstalled>false</ActvInstalled> <!-- GPS APPROACH MODE 2; not with VFROnly -->
+        </ExternalAnnunciators>
+    </Output>
+```
 
 # Buttons
 
