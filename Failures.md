@@ -1,5 +1,9 @@
 # Failures
 
+> [!NOTE]  
+> Failures are only available beginning version 2.3
+
+
 The KLN 90B can fail the way a real unit does, so that you can practice what the Pilot's Guide expects of you: notice
 the failure, read the message, and carry on with other means of navigation. Failures are opt-in. With the random rate
 off (the default) and nothing failed, the unit behaves exactly as before.
