@@ -35,6 +35,7 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
             <WriteGPSSimVars>true</WriteGPSSimVars> <!-- if true, the KLN90 will write various GPS SimVars, which can be used for the HSI, RMI etc. Synced with L:KLN90B_WriteGpsSimvars -->
             <RmiInterface>OBI</RmiInterface> <!-- OBI or ARINC429, how the RMI receives L:KLN90B_GPS_WP_BEARING. Only used by the failure simulation -->
             <DataInterface>ARINC429</DataInterface> <!-- ARINC429 or RS232, how an EFIS, distance indicator or moving map receives position, distance, waypoints and the flight plan. Only used by the failure simulation -->
+            <RmiInstalled>false</RmiInstalled> <!-- true, when an RMI is wired to the bearing output. Only an installed RMI can fail in the failure simulation; the output is written either way -->
             <ExternalAnnunciators> <!-- true for each remote lamp the aircraft has. Only an installed lamp can fail in the failure simulation; the outputs are written either way -->
                 <MsgInstalled>false</MsgInstalled> <!-- L:KLN90B_MsgLight -->
                 <WptInstalled>false</WptInstalled> <!-- L:KLN90B_WptLight -->
@@ -149,4 +150,19 @@ These keys describe how the KLN 90B is wired in your aircraft. The failure simul
 | `Input.HeadingInterface` | `ARINC429`, `RS232` | `ARINC429` | How the heading input is wired (EFIS or KA 90, or an RS-232 converter) |
 | `Output.RmiInterface` | `OBI`, `ARINC429` | `OBI` | How the RMI receives `L:KLN90B_GPS_WP_BEARING` |
 | `Output.DataInterface` | `ARINC429`, `RS232` | `ARINC429` | How an EFIS, distance indicator or moving map receives position, distance, waypoints and the flight plan |
+| `Output.RmiInstalled` | `true`, `false` | `false` | Allows failing the RMI |
 | `Output.ExternalAnnunciators.*Installed` | `true`, `false` | `false` | Defines if the light is installed. A light can only fail if it is marked as installed. See [External Annunciators](https://github.com/falcon71/kln90b/wiki/External-Annunciators) for details |
+
+## ARINC 429 and RS-232 output failures
+
+An instrument that takes the KLN's data over a bus, an EFIS for example, cannot see when the data stop: a KLN that is
+off, still booting, or whose output has failed simply sends nothing. Two read-only LVars say whether the KLN transmits:
+
+| LVar | Type | 1 while |
+|---|---|---|
+| `L:KLN90B_Arinc429OutputTransmitted` | Boolean | the KLN transmits on its ARINC 429 output |
+| `L:KLN90B_Rs232OutputTransmitted` | Boolean | the KLN transmits the nav data on its RS-232 output (`Output.DataInterface` RS232) |
+
+Each is 0 while the KLN is off, while it boots until the Self Test page shows and while that output has failed (FLR: `429 OUTPUT`,
+`RS-232 OUT`). An EFIS can show its reversion mode while the LVar of the output it reads is 0. An EFIS that shows the
+KLN's MSG annunciation from `L:KLN90B_MsgLight` should hide it while that LVar is 0, because this LVar is also used for the MSG lamp of external annunciators.
