@@ -38,7 +38,7 @@ reports it with the message of Appendix B of the Pilot's Guide where there is on
 \* indicates this failure must be enabled by the aircraft developer
 
 A failure only applies to a part your aircraft has. The RS-232 failures, for example, exist only when a fuel computer,
-RS-232 air data, a baro source or an RS-232 heading is configured in [panel.xml](https://github.com/falcon71/kln90b/wiki/panel.xml-customization). The Self Test page shows a flashing `TEST FAIL` instead of
+RS-232 air data, a baro source or an RS-232 heading is configured in the [panel.xml](https://github.com/falcon71/kln90b/wiki/panel.xml-customization). The Self Test page shows a flashing `TEST FAIL` instead of
 `ANNUN ON` while a failure that the real unit's self-test would find is active.
 
 A failed output port sends nothing, so the equipment on that port loses its data: a GPS-coupled autopilot loses its
