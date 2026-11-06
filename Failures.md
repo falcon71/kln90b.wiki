@@ -21,21 +21,28 @@ reports it with the message of Appendix B of the Pilot's Guide where there is on
 
 - the ARINC 429 output (the driven course pointer, roll steering, the digital cross track, and the nav data and the
   RMI bearing when they are routed there). It is always offered, whatever the routing: `ARINC 429 OUTPUT FAIL`
-- the RS-232 output (the nav data when routed there): `RS-232 OUTPUT ERROR`
-- the RMI output (only with `Output.RmiInterface` OBI and `Output.RmiInstalled` true): no message
+- the RS-232 output*: `RS-232 OUTPUT ERROR`
+- the RMI output*: no message
 - the OBS input (the unit can no longer read the course from the indicator): no message
 - the RS-232 input, lost or garbled: `NO RS-232 DATA`, `RS-232 DATA ERROR`
 - the ARINC 429 air data input: `ARINC 429 AIR DATA FAIL`
 - the altitude input: `ALTITUDE FAIL`
+- the to/from flag: `NAV SUPER FLAG FAILURE`
+- the EEPROM, calibration data cannot be read on power up, the screen and CDI will be displaced: `EEPROM FAILURE: IC1045 EXTERNAL D-BAR INVALID`
+- Annunciators*, lamps, their wiring or the driver can fail: `* ANNUNCIATOR FAIL` or `CHECK * ANNUNCIATOR` or no message at all for a burnt out bulb (keep an eye on the self-test page!)
+- the GPS antenna: `RCVR HARDWARE ERROR: 0010`
+- the GPS receiver: `NO RCVR DATA`
+- GPS jamming (manually only, not with MTBF). This takes a while to show their effect while the aircraft enters the range of the jammer. Satellites will slowly drown in noise and loose their signal. `RAIM NOT AVAILABLE CROSS CHECK POSITION` and related messages may be shown. Eventually `SATELLITE COVERAGE INADEQUATE FOR NAV `will be shown.
+- GPS Satellite failure (manually only, not with MTBF), the strongest satellite will fail, degrading navigation performance: `RAIM POSITION ERROR CROSS CHECK POSITION`. Other RAIM and navigation related messages may be shown.
+
+\* indicates this failure must be enabled by the aircraft developer
 
 A failure only applies to a part your aircraft has. The RS-232 failures, for example, exist only when a fuel computer,
-RS-232 air data, a baro source or an RS-232 heading is configured in panel.xml (see
-[panel.xml customization](panel.xml-customization)). The Self Test page shows a flashing `TEST FAIL` instead of
+RS-232 air data, a baro source or an RS-232 heading is configured in [panel.xml](https://github.com/falcon71/kln90b/wiki/panel.xml-customization). The Self Test page shows a flashing `TEST FAIL` instead of
 `ANNUN ON` while a failure that the real unit's self-test would find is active.
 
 A failed output port sends nothing, so the equipment on that port loses its data: a GPS-coupled autopilot loses its
-guidance, and with it a flight plan that other equipment read from the unit (see
-[Accessing the Flight Plan](Accessing-the-Flight-Plan)).
+guidance, and with it a flight plan that other equipment read from the unit.
 
 ### The FLR pages
 
