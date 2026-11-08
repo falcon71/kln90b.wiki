@@ -14,9 +14,6 @@ antenna, receiver and wiring. GPS jamming and spoofing, would reach every receiv
 
 ### What can fail
 
-Interfaces of the unit. Each failure stops that interface the way a broken wire or a dead part would, and the unit
-reports it with the message of Appendix B of the Pilot's Guide where there is one:
-
 - the ARINC 429 output (the driven course pointer, roll steering, the digital cross track, and the nav data and the
   RMI bearing when they are routed there). It is always offered, whatever the routing: `ARINC 429 OUTPUT FAIL`
 - the RS-232 output*: `RS-232 OUTPUT ERROR`
