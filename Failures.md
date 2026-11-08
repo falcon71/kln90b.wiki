@@ -33,7 +33,9 @@ reports it with the message of Appendix B of the Pilot's Guide where there is on
 - the GPS antenna: `RCVR HARDWARE ERROR: 0010`
 - the GPS receiver: `NO RCVR DATA`
 - GPS jamming (manually only, not with MTBF). This takes a while to show their effect while the aircraft enters the range of the jammer. Satellites will slowly drown in noise and loose their signal. `RAIM NOT AVAILABLE CROSS CHECK POSITION` and related messages may be shown. Eventually `SATELLITE COVERAGE INADEQUATE FOR NAV `will be shown.
+- GPS spoofing (manually only, not with MTBF). This takes a while to show their effect while the aircraft enters the range of the spoofer. The spoofer will overpower real signals and the STA 1 page will eventuall display fake satellite data. At that point the KLN will display a wrong location and is unusable for navigation. `RAIM NOT AVAILABLE CROSS CHECK POSITION`, `SATELLITE COVERAGE INADEQUATE FOR NAV`, `SYSTEM TIME UPDATED TO GPS TIME` and related messages may be shown during the transition to a the faked position. If the aircraft is equipped with an altimeter, RAIM may detect the faked position and display `RAIM POSITION ERROR CROSS CHECK POSITION`.
 - GPS Satellite failure (manually only, not with MTBF), the strongest satellite will fail, degrading navigation performance: `RAIM POSITION ERROR CROSS CHECK POSITION`. Other RAIM and navigation related messages may be shown.
+- The battery. The battery health will slowly degrade over 3 to 5 years. The current battery health can be viewed on the FLR 1 page. A few weeks before the battery becomes unusable `BATTERY LOW: SERVICE REQUIRED TO PREVENT LOSS OF USER DATA` will be shown. If the battery degraded to 0%, then it is allowed to randomly fail under the MTBF rules. DO NOT let the battery fail, it will really delete all user data permanently and that data cannot be recovered. The battery health can only be restored by using the SERVICE button on the FLR 1 page.
 
 \* indicates this failure must be enabled by the aircraft developer
 
@@ -51,7 +53,7 @@ between FLR 1, FLR 2 and FLR 3; the outer knob leaves them.
 
 - **FLR 1**: `MTBF` is the mean time between random failures, from 1 to 999 hours (OFF is the default; 0 or CLR sets it
   to OFF). The unit fails one of its failable parts at random, on average once per MTBF of flight time (sim time, only
-  while the unit is on). `SERVICE?` asks `CONFIRM?`; ENT again repairs everything and the status line shows `SERVICED`.
+  while the unit is on). `SERVICE?` repairs all failures, restores the battery to 100% and corrects the GPS epoch.
 - **FLR 2**: the failures that are active. CLR on an entry asks `REPAIR    ?`; ENT repairs it, CLR cancels.
 - **FLR 3**: the failures that can happen on this aircraft and are not active. ENT on an entry asks `FAIL      ?`;
   ENT again fails it at once, also with the MTBF off. CLR cancels.
