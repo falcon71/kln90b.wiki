@@ -47,9 +47,8 @@ between FLR 1, FLR 2 and FLR 3; the outer knob leaves them.
 
 - **FLR 1**: `MTBF` is the mean time between random failures, from 1 to 999 hours (OFF is the default; 0 or CLR sets it
   to OFF). The unit fails one of its failable parts at random, on average once per MTBF of flight time (sim time, only
-  while the unit is on). `SERVICE?` repairs all failures, restores the battery to 100% and corrects the GPS epoch.
-- **FLR 2**: the failures that are active. CLR on an entry asks `REPAIR    ?`; ENT repairs it, CLR cancels.
-- **FLR 3**: the failures that can happen on this aircraft and are not active. ENT on an entry asks `FAIL      ?`;
-  ENT again fails it at once, also with the MTBF off. CLR cancels.
+  while the unit is on). `BATTERY` shows the health of the battery in percent. `SERVICE?` repairs all failures, restores the battery to 100% and corrects the GPS epoch.
+- **FLR 2**: the failures that are active. CLR on an entry repairs this failure.
+- **FLR 3**: the failures that can happen on this aircraft and are not active. ENT on an entry fails it at once, also with the MTBF off.
 
 Failures persist between flights, per aircraft, until you repair them.
