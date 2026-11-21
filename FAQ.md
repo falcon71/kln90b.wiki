@@ -44,8 +44,7 @@ The name of SUP waypoints have a maximum length of 5 characters and the KLN will
 The KLN uses the AIRAC from the base sim. Either wait until Asobo updates the AIRAC or update it with Navigraph. Another workaround is to set the date in the sim to the past.
 
 ### Updating the nav data
-If you use Navigraph, please see these instructions on how to update the nav data of the sim, no further steps are required in the KLN:
-https://forum.navigraph.com/t/faq-msfs-how-to-install-update-the-navigraph-navdata-installer/4135
+If you use Navigraph, please see their instructions on how to update the nav data of the simulator, no further steps are required in the KLN.
 
 Otherwise, the Asobo updates will be applied automatically when available, no further steps are required in the KLN.
 
