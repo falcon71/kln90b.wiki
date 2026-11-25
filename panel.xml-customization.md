@@ -21,8 +21,8 @@ The behaviour of the unit can be customized with a panel.xml file. This file sho
                 <IsInterfaced>false</IsInterfaced>
                 <Unit>GAL</Unit> <!-- GAL,IMP,L,KG or LB -->
                 <Type>Avgas</Type> <!-- Avgas, JetA1 or JetB -->
-                <FOBTransmitted>true</FOBTransmitted> <!-- false if Fuel On Board must be entered by the pilot manually -->
-                <FuelUsedTransmitted>true</FuelUsedTransmitted> <!-- false if this fuel computer does not transmit Fuel Used -->
+                <FOBTransmitted>true</FOBTransmitted> <!-- false for a Shadin fuel computer without a fuel flow display: the pilot enters the Fuel On Board on OTH 5 and the unit counts it down by the Fuel Used. Never false together with FuelUsedTransmitted -->
+                <FuelUsedTransmitted>true</FuelUsedTransmitted> <!-- false for an ARNAV fuel computer, which does not transmit Fuel Used. Never false together with FOBTransmitted -->
             </FuelComputer>
             <ExternalSwitches>
                 <LegObsSwitchInstalled>false</LegObsSwitchInstalled> <!-- true, when an external switch is installed, that toggles between LEG/OBS mode. Recommended for approaches. -->
@@ -77,9 +77,9 @@ You can turn heading input on and off on the fly by writing `L:KLN90B_HeadingInp
 
 **Type**: The fuel type used when calculating GAL, IMP or L. Defaults to Avgas
 
-**FOBTransmitted**: false if Fuel On Board must be entered by the pilot manually
+**FOBTransmitted**: false if Fuel On Board must be entered by the pilot manually. Some Shadin fuel computer installations do not transmit fuel on board.
 
-**FuelUsedTransmitted**: false if this fuel computer does not transmit Fuel Used
+**FuelUsedTransmitted**: false if this fuel computer does not transmit Fuel Used, as is the case for ARNAV fuel computers.
 
 ### ExternalSwitches
 **LegObsSwitchInstalled**: If set to true, the MOD 1 and MOD 2 pages become readonly and an external switch must to used to toggle between the LEG and OBS mode. Use `GPS OBS ACTIVE` to toggle between OBS and LEG mode. For more details, see [[External Annunciators|External-Annunciators]].
