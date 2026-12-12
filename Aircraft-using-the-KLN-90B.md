@@ -18,6 +18,7 @@ This is a list of known aircraft, that use this KLN 90B:
 * [Black Square - Duke Bundle](https://www.justflight.com/product/black-square-piston-turbine-duke-bundle)
     * [Black Square - Piston Duke](https://www.justflight.com/product/black-square-piston-duke)
     * [Black Square - Turbine Duke](https://www.justflight.com/product/black-square-turbine-duke)
+* [Lagaffe - DC-4 Skymaster](https://sim-outhouse.org/sohforums/threads/dc-4-skymaster.166835/) 
 * [NextGen Simulations - EMB-110 v2](https://nextgensim.com.co/Products/E110FS24) 
 * [rostyk - Autopilot & KLN 90B GPS for An-28 by ATSimulations](https://flightsim.to/addon/119865/an-28-autopilot-kln-90b-gps)
 * [Sal1800 - Cessna T206H](https://flightsim.to/file/75081/cessna-t206h)
@@ -29,4 +30,3 @@ Upcoming:
 * [Helix Collective - Ka-26](https://discord.gg/JgZtnGj3) 
 * [Helix Collective - Ka-27/32](https://discord.gg/JgZtnGj3) 
 * [Lagaffe - Canso PBY-5](https://sim-outhouse.org/sohforums/threads/an-old-project-brought-up-to-date-canso-pby-5-of-sagq.123262/) 
-* [Lagaffe - DC-4 Skymaster](https://sim-outhouse.org/sohforums/threads/dc-4-skymaster.166835/) 
