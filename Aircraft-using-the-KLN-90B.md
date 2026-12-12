@@ -18,6 +18,7 @@ This is a list of known aircraft, that use this KLN 90B:
 * [Black Square - Duke Bundle](https://www.justflight.com/product/black-square-piston-turbine-duke-bundle)
     * [Black Square - Piston Duke](https://www.justflight.com/product/black-square-piston-duke)
     * [Black Square - Turbine Duke](https://www.justflight.com/product/black-square-turbine-duke)
+* [fiakok - Bendix/King KLN 90B GPS + Garmin GTX 330 Transponder for the Digital Aeronautics Mi-2](https://flightsim.to/addon/120839/bendix-king-kln-90b-gps-garmin-gtx-330-transponder-for-the-digital-aeronautics-mi-2-msfs-2024) 
 * [Lagaffe - DC-4 Skymaster](https://sim-outhouse.org/sohforums/threads/dc-4-skymaster.166835/) 
 * [NextGen Simulations - EMB-110 v2](https://nextgensim.com.co/Products/E110FS24) 
 * [rostyk - Autopilot & KLN 90B GPS for An-28 by ATSimulations](https://flightsim.to/addon/119865/an-28-autopilot-kln-90b-gps)
