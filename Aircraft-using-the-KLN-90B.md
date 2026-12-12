@@ -19,6 +19,7 @@ This is a list of known aircraft, that use this KLN 90B:
     * [Black Square - Piston Duke](https://www.justflight.com/product/black-square-piston-duke)
     * [Black Square - Turbine Duke](https://www.justflight.com/product/black-square-turbine-duke)
 * [NextGen Simulations - EMB-110 v2](https://nextgensim.com.co/Products/E110FS24) 
+* [rostyk - Autopilot & KLN 90B GPS for An-28 by ATSimulations](https://flightsim.to/addon/119865/an-28-autopilot-kln-90b-gps)
 * [Sal1800 - Cessna T206H](https://flightsim.to/file/75081/cessna-t206h)
 * [tcplanes - Tu154M](https://github.com/tcplanes/Tu154M-fs/)
 
