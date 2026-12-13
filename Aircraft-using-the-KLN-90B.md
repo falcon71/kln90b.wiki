@@ -27,7 +27,7 @@ This is a list of known aircraft, that use this KLN 90B:
 
 
 Upcoming:
-* [Ablomis - Tu-154](https://www.patreon.com/ablomis) 
+* [FSS & Ablomis - Tu-154M](https://flightsim-studio.com/news/tupolev-tu-154m-reveal) 
 * [Helix Collective - Ka-26](https://discord.gg/JgZtnGj3) 
 * [Helix Collective - Ka-27/32](https://discord.gg/JgZtnGj3) 
 * [Lagaffe - Canso PBY-5](https://sim-outhouse.org/sohforums/threads/an-old-project-brought-up-to-date-canso-pby-5-of-sagq.123262/) 
