@@ -1,1 +1,1 @@
-Welcome to the kln90b wiki!
+The documentation for this project now lives at https://falcon71.github.io/.
